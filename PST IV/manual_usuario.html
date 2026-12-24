@@ -1,0 +1,567 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Manual de usuario de Venvidrio para las operaciones de Zona Caliente.">
+  <title>Manual de Usuario | Venvidrio</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #202b35;
+      --muted: #5d6872;
+      --line: #cbd2d8;
+      --paper: #fff;
+      --canvas: #edf0f2;
+      --accent: #315a70;
+      --accent-soft: #f0f4f6;
+      --blue: #315a70;
+      --blue-soft: #f0f4f6;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--canvas);
+      color: var(--ink);
+      font: 15px/1.65 "Segoe UI", Arial, sans-serif;
+    }
+
+    .toolbar {
+      position: sticky;
+      z-index: 5;
+      top: 0;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: .65rem;
+      padding: .8rem 1rem;
+      border-bottom: 1px solid var(--line);
+      background: #fff;
+    }
+
+    button, .upload-label {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: .45rem;
+      min-height: 40px;
+      padding: .55rem .9rem;
+      border: 1px solid var(--line);
+      border-radius: 3px;
+      background: var(--paper);
+      color: var(--ink);
+      font: inherit;
+      font-size: .9rem;
+      font-weight: 650;
+      cursor: pointer;
+    }
+
+    button.primary {
+      border-color: #315a70;
+      background: #315a70;
+      color: #fff;
+    }
+
+    button:hover, .upload-label:hover { filter: brightness(.97); }
+    button:focus-visible, .upload-label:focus-within {
+      outline: 3px solid #f59e0b;
+      outline-offset: 3px;
+    }
+
+    main {
+      width: min(920px, calc(100% - 2rem));
+      margin: 1.5rem auto 4rem;
+    }
+
+    .cover, .section, .contents {
+      border: 1px solid var(--line);
+      border-radius: 2px;
+      background: var(--paper);
+    }
+
+    .cover {
+      padding: clamp(2rem, 6vw, 4rem);
+      border-top: 8px solid #315a70;
+      color: var(--ink);
+      background: #fff;
+    }
+
+    .eyebrow {
+      display: block;
+      margin-bottom: 2.2rem;
+      color: var(--blue);
+      font-size: .8rem;
+      font-weight: 700;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+
+    h1, h2, h3 { line-height: 1.2; }
+    h1 { max-width: 700px; margin: 0; color: #243f50; font-size: clamp(2.1rem, 5vw, 3.2rem); }
+    .cover p { max-width: 650px; margin: .8rem 0 2rem; color: var(--muted); font-size: 1rem; }
+    .cover-meta { margin-top: 0; color: var(--muted); font-size: .85rem; }
+
+    .document-control {
+      width: 100%;
+      margin: 2rem 0 1.25rem;
+      border-collapse: collapse;
+      font-size: .88rem;
+    }
+
+    .document-control th, .document-control td {
+      padding: .55rem .65rem;
+      border: 1px solid var(--line);
+      text-align: left;
+      vertical-align: top;
+    }
+
+    .document-control th { width: 22%; background: #f3f5f6; font-weight: 650; }
+    .contents { margin-top: 1rem; padding: 1.5rem 1.75rem; }
+    .contents h2 { margin: 0 0 .75rem; font-size: 1.15rem; }
+    .contents ol { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: .4rem 1.5rem; margin: 0; padding-left: 1.3rem; }
+
+    .section { margin-top: 1rem; padding: clamp(1.25rem, 4vw, 2rem); scroll-margin-top: 82px; border-top: 3px solid #315a70; }
+    .section h2 { margin: 0 0 1rem; padding-bottom: .65rem; border-bottom: 1px solid var(--line); color: #243f50; font-size: clamp(1.35rem, 3vw, 1.8rem); }
+    .section h3 { margin: 1.4rem 0 .45rem; font-size: 1.05rem; }
+    .section p:first-of-type { margin-top: 0; }
+    .section li { margin: .35rem 0; }
+
+    .note, .warning {
+      margin: 1rem 0;
+      padding: .85rem 1rem;
+      border-left: 4px solid var(--blue);
+      border-radius: 0;
+      background: var(--blue-soft);
+    }
+
+    .warning { border-left-color: #68737b; background: #f2f3f4; }
+    .tag { color: var(--blue); font-weight: 700; }
+
+    .capture {
+      margin: 1.25rem 0 .25rem;
+      padding: .85rem;
+      border: 1px dashed #9aaabd;
+      border-radius: 2px;
+      background: #f7f8f8;
+    }
+
+    .capture.dragging { border-color: var(--accent); background: var(--accent-soft); }
+    .capture figcaption { margin: 0 0 .7rem; font-size: .9rem; font-weight: 750; }
+    .capture-empty {
+      display: grid;
+      min-height: 175px;
+      place-items: center;
+      padding: 1rem;
+      border: 1px solid #e3e9ef;
+      border-radius: 2px;
+      background: #fff;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    .capture img {
+      display: block;
+      width: 100%;
+      max-height: 650px;
+      border: 1px solid var(--line);
+      border-radius: 2px;
+      background: #fff;
+      object-fit: contain;
+    }
+
+    .capture-controls { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; margin-top: .75rem; }
+    .capture input[type="file"] { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); }
+    .capture .file-name { color: var(--muted); font-size: .82rem; overflow-wrap: anywhere; }
+    .capture .remove-capture { min-height: 34px; padding: .35rem .65rem; font-size: .82rem; }
+    .capture .empty-state[hidden], .capture img[hidden], [hidden] { display: none !important; }
+
+    footer { padding: 1rem; border-top: 1px solid var(--line); color: var(--muted); text-align: center; font-size: .82rem; }
+
+    @media (max-width: 600px) {
+      main { width: min(100% - 1rem, 1050px); margin-top: .6rem; }
+      .cover, .contents, .section { border-radius: 2px; }
+      .cover { padding: 2rem 1.3rem; }
+      .contents ol { display: block; }
+      .contents li { margin: .3rem 0; }
+    }
+
+    @media print {
+      @page { margin: 16mm; }
+      body { background: #fff; font-size: 10.5pt; }
+      .toolbar, .capture-controls { display: none !important; }
+      main { width: 100%; margin: 0; }
+      .cover, .section, .contents { break-inside: avoid; }
+      .cover { min-height: 245mm; display: flex; flex-direction: column; justify-content: center; }
+      .section { margin-top: 8mm; padding: 8mm; }
+      .contents { break-after: page; }
+      .capture { break-inside: avoid; }
+      .capture-empty[hidden] { display: none !important; }
+      .capture img { max-height: 180mm; }
+      .section h2, .document-control th { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+      footer { margin-top: 8mm; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar" aria-label="Herramientas del manual">
+    <button class="primary" id="download-manual" type="button">Descargar manual con capturas</button>
+    <button id="print-manual" type="button">Imprimir / Guardar como PDF</button>
+    <button id="clear-captures" type="button">Quitar todas las capturas</button>
+    <span id="manual-status" role="status" aria-live="polite"></span>
+  </div>
+
+  <main>
+    <header class="cover">
+      <span class="eyebrow">Venvidrio · Zona Caliente</span>
+      <h1>Manual de Usuario</h1>
+      <p>Instructivo para la consulta de indicadores, el registro de operaciones y la gestión de información del sistema.</p>
+      <table class="document-control" aria-label="Control documental">
+        <tbody>
+          <tr><th>Tipo de documento</th><td>Manual de usuario</td><th>Área responsable</th><td>Operaciones · Zona Caliente</td></tr>
+          <tr><th>Código</th><td>Por asignar</td><th>Versión</th><td>1.0</td></tr>
+          <tr><th>Fecha de emisión</th><td>10 de noviembre de 2026</td><th>Estado</th><td>Documento de referencia</td></tr>
+          <tr><th>Elaborado por</th><td>Por completar</td><th>Aprobado por</th><td>Por completar</td></tr>
+        </tbody>
+      </table>
+      <div class="cover-meta">Documento destinado a orientar al personal autorizado en el uso de la aplicación Venvidrio.</div>
+    </header>
+
+    <section class="contents" aria-label="Contenido del manual">
+      <h2>Contenido</h2>
+      <ol>
+        <li>Acceso y navegación</li>
+        <li>Panel de control</li>
+        <li>Control de producción</li>
+        <li>Inspecciones de calidad</li>
+        <li>Tiempos de parada</li>
+        <li>Moldería</li>
+        <li>Asistente IA y fichas de fallas</li>
+        <li>Administración y catálogos</li>
+        <li>Buenas prácticas y ayuda</li>
+      </ol>
+    </section>
+
+    <section class="section" id="acceso">
+      <h2>1. Acceso y navegación</h2>
+      <p>El acceso se realiza con el nombre de usuario y la clave entregados por el administrador. La aplicación muestra las opciones disponibles de acuerdo con el rol asignado.</p>
+      <ol>
+        <li>Abra la dirección web de Venvidrio proporcionada por su organización.</li>
+        <li>Escriba su <strong>nombre de usuario</strong> y <strong>clave</strong>.</li>
+        <li>Seleccione <strong>Iniciar Sesión</strong>. Si los datos no son válidos, revise las credenciales o contacte al administrador.</li>
+        <li>Use el menú lateral para ir al panel, producción, inspecciones, paradas, moldería o asistente.</li>
+        <li>Para terminar, seleccione <strong>Cerrar Sesión</strong> en la parte inferior del menú.</li>
+      </ol>
+      <div class="note"><strong>Administración:</strong> las opciones de usuarios, turnos, grupos, máquinas y catálogos están disponibles para el rol Administrador.</div>
+      <figure class="capture" data-capture>
+        <figcaption>Captura 1 · Inicio de sesión y menú principal</figcaption>
+        <div class="capture-empty">Arrastre aquí una captura de pantalla o use «Cargar imagen».</div>
+        <img alt="Captura del inicio de sesión y menú principal" hidden>
+        <div class="capture-controls">
+          <label class="upload-label">Cargar imagen<input type="file" accept="image/*" aria-label="Cargar captura del inicio de sesión"></label>
+          <button class="remove-capture" type="button" hidden>Quitar imagen</button>
+          <span class="file-name"></span>
+        </div>
+      </figure>
+    </section>
+
+    <section class="section" id="dashboard">
+      <h2>2. Panel de control</h2>
+      <p>El <strong>Dashboard Estadístico</strong> presenta un resumen de la operación de Zona Caliente. Sus indicadores se alimentan de los registros disponibles en el sistema.</p>
+      <ul>
+        <li>Revise las tarjetas de eficiencia de formación y empaque, pérdidas y producto retenido.</li>
+        <li>Consulte tendencias de eficiencia, comparativos por grupo y el resumen operativo.</li>
+        <li>Revise el estado de las secciones de máquinas IS y los defectos de calidad con más incidencias.</li>
+        <li>Use los filtros de fechas disponibles en los gráficos para ajustar el período mostrado.</li>
+      </ul>
+      <div class="note">El panel es principalmente de consulta: para corregir o completar información, abra el módulo donde se registró originalmente.</div>
+      <figure class="capture" data-capture>
+        <figcaption>Captura 2 · Dashboard estadístico e indicadores</figcaption>
+        <div class="capture-empty">Espacio para la captura del panel de control.</div>
+        <img alt="Captura del dashboard estadístico" hidden>
+        <div class="capture-controls">
+          <label class="upload-label">Cargar imagen<input type="file" accept="image/*" aria-label="Cargar captura del dashboard"></label>
+          <button class="remove-capture" type="button" hidden>Quitar imagen</button>
+          <span class="file-name"></span>
+        </div>
+      </figure>
+    </section>
+
+    <section class="section" id="produccion">
+      <h2>3. Control de producción</h2>
+      <p>Este módulo permite registrar y consultar el volumen diario de producción y empaque.</p>
+      <ol>
+        <li>Abra <strong>Producción</strong> en el menú lateral.</li>
+        <li>En el historial, seleccione <strong>Nuevo Registro</strong> para crear un registro.</li>
+        <li>Complete los datos solicitados por el formulario, como fecha, turno, máquina, producto y cantidades.</li>
+        <li>Revise los valores y guarde el registro con el botón disponible en el formulario.</li>
+        <li>Para revisar o modificar un dato existente, abra su detalle desde el historial y seleccione la opción de edición.</li>
+      </ol>
+      <div class="warning"><strong>Atención:</strong> no se permiten registros de turnos futuros. Si registra un turno anterior, la aplicación puede solicitar confirmación.</div>
+      <figure class="capture" data-capture>
+        <figcaption>Captura 3 · Historial y registro de producción</figcaption>
+        <div class="capture-empty">Espacio para la captura del historial o del formulario de producción.</div>
+        <img alt="Captura del módulo de producción" hidden>
+        <div class="capture-controls">
+          <label class="upload-label">Cargar imagen<input type="file" accept="image/*" aria-label="Cargar captura de producción"></label>
+          <button class="remove-capture" type="button" hidden>Quitar imagen</button>
+          <span class="file-name"></span>
+        </div>
+      </figure>
+    </section>
+
+    <section class="section" id="inspecciones">
+      <h2>4. Inspecciones de calidad</h2>
+      <p>Use este módulo para registrar controles de calidad, temperatura y defectos observados en Zona Caliente.</p>
+      <ol>
+        <li>Abra <strong>Inspecciones</strong> y seleccione la opción para registrar un control.</li>
+        <li>Complete los datos solicitados, incluyendo la información de máquina, inspección y lote cuando corresponda.</li>
+        <li>Registre cada defecto y su cantidad detectada; agregue las observaciones necesarias para describir el hallazgo.</li>
+        <li>Revise el formulario y guárdelo. Use el listado para consultar los controles registrados.</li>
+      </ol>
+      <div class="note">Las inspecciones se reflejan en los resúmenes y en los indicadores de calidad del dashboard.</div>
+      <figure class="capture" data-capture>
+        <figcaption>Captura 4 · Control de calidad y defectos</figcaption>
+        <div class="capture-empty">Espacio para la captura del listado o formulario de inspección.</div>
+        <img alt="Captura del módulo de inspecciones" hidden>
+        <div class="capture-controls">
+          <label class="upload-label">Cargar imagen<input type="file" accept="image/*" aria-label="Cargar captura de inspecciones"></label>
+          <button class="remove-capture" type="button" hidden>Quitar imagen</button>
+          <span class="file-name"></span>
+        </div>
+      </figure>
+    </section>
+
+    <section class="section" id="paradas">
+      <h2>5. Tiempos de parada</h2>
+      <p>Registre las detenciones por sección IS de la máquina formadora para documentar el evento y facilitar su consulta.</p>
+      <ol>
+        <li>Abra <strong>Paradas</strong> desde el menú lateral.</li>
+        <li>Seleccione la opción para registrar una parada.</li>
+        <li>Complete los campos disponibles, como máquina, sección, tipo, duración y descripción del evento.</li>
+        <li>Guarde el registro y verifique que aparezca en el listado.</li>
+      </ol>
+      <figure class="capture" data-capture>
+        <figcaption>Captura 5 · Registro e historial de paradas</figcaption>
+        <div class="capture-empty">Espacio para la captura del registro de tiempos de parada.</div>
+        <img alt="Captura del módulo de tiempos de parada" hidden>
+        <div class="capture-controls">
+          <label class="upload-label">Cargar imagen<input type="file" accept="image/*" aria-label="Cargar captura de paradas"></label>
+          <button class="remove-capture" type="button" hidden>Quitar imagen</button>
+          <span class="file-name"></span>
+        </div>
+      </figure>
+    </section>
+
+    <section class="section" id="molderia">
+      <h2>6. Moldería</h2>
+      <p>El módulo reúne equipos de moldería, la aprobación de montaje (F-F221001) y el control de vida útil.</p>
+      <ol>
+        <li>Abra <strong>Moldería</strong> y consulte la lista de equipos existentes.</li>
+        <li>Para crear un equipo, seleccione <strong>Nuevo Equipo</strong>.</li>
+        <li>Complete los datos requeridos, como código de molde, serial y vida útil máxima; agregue proceso si aplica.</li>
+        <li>Registre las mediciones de CPK y los ítems del checklist de montaje disponibles en el formulario.</li>
+        <li>Guarde el equipo y utilice la lista para consultar o editar la información cuando sea necesario.</li>
+      </ol>
+      <figure class="capture" data-capture>
+        <figcaption>Captura 6 · Equipos y formulario de moldería</figcaption>
+        <div class="capture-empty">Espacio para la captura de equipos o del formulario de moldería.</div>
+        <img alt="Captura del módulo de moldería" hidden>
+        <div class="capture-controls">
+          <label class="upload-label">Cargar imagen<input type="file" accept="image/*" aria-label="Cargar captura de moldería"></label>
+          <button class="remove-capture" type="button" hidden>Quitar imagen</button>
+          <span class="file-name"></span>
+        </div>
+      </figure>
+    </section>
+
+    <section class="section" id="asistente">
+      <h2>7. Asistente IA y fichas de fallas</h2>
+      <p>El asistente ayuda a consultar información sobre defectos en botellas de vidrio, ajustes de máquinas IS y experiencias operativas registradas.</p>
+      <h3>Consultar al asistente</h3>
+      <ol>
+        <li>Abra <strong>Asistente IA</strong> en el menú.</li>
+        <li>Escriba una pregunta o elija una consulta sugerida.</li>
+        <li>Envíe el mensaje y lea la respuesta en la conversación. Puede copiar el texto de una respuesta.</li>
+      </ol>
+      <h3>Consultar o registrar una ficha de falla</h3>
+      <p>En la pestaña de fichas puede buscar fichas disponibles y abrir el formulario para registrar una falla. Complete el título, la descripción y la solución; el nombre de quien reporta puede aparecer precargado.</p>
+      <div class="warning">Las respuestas del asistente son orientativas. Confirme cualquier ajuste de proceso con los procedimientos y responsables técnicos de planta.</div>
+      <figure class="capture" data-capture>
+        <figcaption>Captura 7 · Conversación y fichas de fallas</figcaption>
+        <div class="capture-empty">Espacio para una captura del chat o de la pestaña de fichas.</div>
+        <img alt="Captura del asistente IA y fichas de fallas" hidden>
+        <div class="capture-controls">
+          <label class="upload-label">Cargar imagen<input type="file" accept="image/*" aria-label="Cargar captura del asistente"></label>
+          <button class="remove-capture" type="button" hidden>Quitar imagen</button>
+          <span class="file-name"></span>
+        </div>
+      </figure>
+    </section>
+
+    <section class="section" id="administracion">
+      <h2>8. Administración y catálogos</h2>
+      <p>Las opciones de esta sección son exclusivas del rol Administrador. El sistema utiliza pantallas de mantenimiento para crear, consultar, editar y eliminar registros de los catálogos.</p>
+      <h3>Administrar datos</h3>
+      <ol>
+        <li>Abra la opción correspondiente: <strong>Usuarios</strong>, <strong>Turnos</strong>, <strong>Grupos</strong> o <strong>Máquinas</strong>.</li>
+        <li>Para agregar un elemento, seleccione <strong>Registrar</strong> y complete el formulario.</li>
+        <li>Use las acciones del listado para editar o eliminar un elemento. Revise cuidadosamente antes de confirmar una eliminación.</li>
+      </ol>
+      <h3>Catálogos disponibles</h3>
+      <p>Los catálogos incluyen productos, defectos, inspectores, moldes, premoldes, instalación de moldes y tipos de parada. Mantenga estos datos actualizados para que estén disponibles en los formularios operativos.</p>
+      <div class="note">Los nombres y campos pueden variar según el catálogo seleccionado. Complete los campos que muestra el formulario y confirme la operación.</div>
+      <figure class="capture" data-capture>
+        <figcaption>Captura 8 · Mantenimiento de usuarios o catálogos</figcaption>
+        <div class="capture-empty">Espacio para la captura de una pantalla de administración.</div>
+        <img alt="Captura del módulo de administración" hidden>
+        <div class="capture-controls">
+          <label class="upload-label">Cargar imagen<input type="file" accept="image/*" aria-label="Cargar captura de administración"></label>
+          <button class="remove-capture" type="button" hidden>Quitar imagen</button>
+          <span class="file-name"></span>
+        </div>
+      </figure>
+    </section>
+
+    <section class="section" id="buenas-practicas">
+      <h2>9. Buenas prácticas y ayuda</h2>
+      <ul>
+        <li>Verifique máquina, turno, fecha, lote y cantidades antes de guardar.</li>
+        <li>Escriba observaciones concretas que ayuden a identificar el evento o defecto.</li>
+        <li>Evite compartir sus credenciales y cierre sesión al terminar, especialmente en equipos compartidos.</li>
+        <li>Si un listado no carga o una operación muestra un error, vuelva a intentarlo y comunique el mensaje al administrador.</li>
+        <li>El modo claro u oscuro se cambia con el botón de tema en la parte superior de cada pantalla.</li>
+      </ul>
+      <p>Para consultas operativas, contacte al responsable de su área. Para problemas de acceso, datos o disponibilidad del sistema, contacte al administrador.</p>
+      <figure class="capture" data-capture>
+        <figcaption>Captura 9 · Tema de pantalla o mensaje de ayuda</figcaption>
+        <div class="capture-empty">Espacio opcional para una captura adicional.</div>
+        <img alt="Captura adicional del sistema" hidden>
+        <div class="capture-controls">
+          <label class="upload-label">Cargar imagen<input type="file" accept="image/*" aria-label="Cargar captura adicional"></label>
+          <button class="remove-capture" type="button" hidden>Quitar imagen</button>
+          <span class="file-name"></span>
+        </div>
+      </figure>
+    </section>
+
+    <footer>VENVIDRIO · MANUAL DE USUARIO · ZONA CALIENTE<br>Uso interno. Distribución conforme a los procedimientos de la organización.</footer>
+  </main>
+
+  <script>
+    const status = document.getElementById('manual-status');
+
+    function showCapture(figure, dataUrl, fileName) {
+      const image = figure.querySelector('img');
+      const empty = figure.querySelector('.capture-empty');
+      const removeButton = figure.querySelector('.remove-capture');
+      const fileLabel = figure.querySelector('.file-name');
+
+      image.src = dataUrl;
+      image.hidden = false;
+      image.alt = `${figure.querySelector('figcaption').textContent} - ${fileName}`;
+      empty.hidden = true;
+      removeButton.hidden = false;
+      fileLabel.textContent = fileName;
+      figure.dataset.fileName = fileName;
+    }
+
+    function clearCapture(figure) {
+      const image = figure.querySelector('img');
+      image.removeAttribute('src');
+      image.hidden = true;
+      figure.querySelector('.capture-empty').hidden = false;
+      figure.querySelector('.remove-capture').hidden = true;
+      figure.querySelector('.file-name').textContent = '';
+      figure.querySelector('input[type="file"]').value = '';
+      delete figure.dataset.fileName;
+    }
+
+    document.querySelectorAll('[data-capture]').forEach((figure) => {
+      const input = figure.querySelector('input[type="file"]');
+
+      input.addEventListener('change', () => {
+        const file = input.files && input.files[0];
+        if (!file) return;
+        if (!file.type.startsWith('image/')) {
+          status.textContent = 'Seleccione un archivo de imagen.';
+          input.value = '';
+          return;
+        }
+
+        const reader = new FileReader();
+        reader.addEventListener('load', () => {
+          if (typeof reader.result !== 'string') {
+            status.textContent = 'No se pudo leer la imagen seleccionada.';
+            return;
+          }
+          showCapture(figure, reader.result, file.name);
+          status.textContent = `Captura cargada: ${file.name}`;
+        });
+        reader.addEventListener('error', () => {
+          status.textContent = `No se pudo leer ${file.name}. Intente con otra imagen.`;
+        });
+        reader.readAsDataURL(file);
+      });
+
+      figure.querySelector('.remove-capture').addEventListener('click', () => {
+        clearCapture(figure);
+        status.textContent = 'Captura quitada.';
+      });
+
+      figure.addEventListener('dragover', (event) => {
+        event.preventDefault();
+        figure.classList.add('dragging');
+      });
+
+      figure.addEventListener('dragleave', (event) => {
+        if (!figure.contains(event.relatedTarget)) figure.classList.remove('dragging');
+      });
+
+      figure.addEventListener('drop', (event) => {
+        event.preventDefault();
+        figure.classList.remove('dragging');
+        const file = event.dataTransfer.files && event.dataTransfer.files[0];
+        if (!file) return;
+        if (!file.type.startsWith('image/')) {
+          status.textContent = 'Arrastre un archivo de imagen.';
+          return;
+        }
+        const reader = new FileReader();
+        reader.addEventListener('load', () => {
+          if (typeof reader.result === 'string') {
+            showCapture(figure, reader.result, file.name);
+            status.textContent = `Captura cargada: ${file.name}`;
+          }
+        });
+        reader.addEventListener('error', () => {
+          status.textContent = `No se pudo leer ${file.name}. Intente con otra imagen.`;
+        });
+        reader.readAsDataURL(file);
+      });
+    });
+
+    document.getElementById('clear-captures').addEventListener('click', () => {
+      document.querySelectorAll('[data-capture]').forEach(clearCapture);
+      status.textContent = 'Se quitaron todas las capturas.';
+    });
+
+    document.getElementById('print-manual').addEventListener('click', () => window.print());
+
+    document.getElementById('download-manual').addEventListener('click', () => {
+      const content = `<!doctype html>\n${document.documentElement.outerHTML}`;
+      const file = new Blob([content], { type: 'text/html;charset=utf-8' });
+      const url = URL.createObjectURL(file);
+      const link = document.createElement('a');
+      link.href = url;
+      link.download = 'manual_usuario_venvidrio_con_capturas.html';
+      document.body.appendChild(link);
+      link.click();
+      link.remove();
+      URL.revokeObjectURL(url);
+      status.textContent = 'Se descargó una copia del manual con las capturas cargadas.';
+    });
+  </script>
+</body>
+</html>

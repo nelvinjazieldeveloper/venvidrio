@@ -1,0 +1,1569 @@
+GUÍA PRACTICA PARA CORREGIR 
+DEFECTOS
+Fecha Elaboración:
+15/08/2000
+Fecha Revisión: 
+12/01/2017
+Manual
+Manual de Procedimientos de Producción 
+(F-M184001)
+Area Específica del Manual
+Producción (184)
+APÉNDICE
+
+CORREGIR ROTURAS DE CUELLO.
+1.
+Ubicar en que secciones está saliendo la rotura.
+2.
+Identificar el tipo de rotura según el posible origen:  
+ü Por Temperatura:     
+ü Por mal ajuste premolde corona o por desajuste de los mecanismos de pistón . 
+ü Por premolde de cuello ancho o angosto.
+
+3.
+Si se observa este defecto  de premolde se debe cambiar. Para el cambio del 
+premolde se deben seguir los siguientes pasos:
+3.1.
+Cortar la caída de la gota de la sección presionando el botón “vidrio” en la 
+Caja Soc y/o Consola de control electronico, en este momento deja de caer vidrio en 
+la sección que se va a cambiar el premolde.
+3.2.
+Se procede a parar la sección presionando en la Caja Soc y /o Consola de 
+control electronico el botón colocado para dicho fin correspondiente a la sección que 
+se va a parar.
+3.3.
+Retirar el premolde de la bisagra.
+3.4.
+Colocar el premolde nuevo en la guía.
+3.5.
+Arrancar la sección presionando el botón colocado para tal fin en los 
+controles de la caja   Soc.
+3.6.
+Presionar en la Caja Soc y/o Consola de control electrónico  el botón de 
+vidrio para permitir de nuevo el flujo de vidrio a la sección.
+4.
+Si la rotura está en casi todas las secciones y tiene apariencia de temperatura 
+proceder de la siguiente forma:
+4.1.
+Verificar si la temperatura óptica del Forehearth está en rango de acuerdo 
+a la historia de trabajo.
+4.2.
+Verificar temperatura de acondicionamiento en el UC 5000 del panel de 
+control de temperaturas. 
+4.3.
+Revisar manómetro de soplo de asentamiento ubicado en el Manifold de 
+
+la máquina vista desde el lado del molde, el valor debe estar ajustado al indicado en 
+la  historia de trabajo. De  lo contrario ajustarlo en la válvula respectiva con una llave 
+ajustable.
+4.4.
+Aumentar el tiempo entre lubricación si la rotura es por frío, el tiempo se 
+ajusta en los controles del temporizador que registra el tiempo de lubricación. Para 
+ajustar el tiempo de lubricación solo debe girarse la perilla del reloj que controla el 
+tiempo de lubricación en los controles de los temporizadores, lo muevo en el sentido 
+de las  agujas del reloj si se desea aumentar el tiempo y en el sentido contrario si se 
+desea  disminuir.
+4.5.
+Disminuir el tiempo entre lubricación, si la rotura es por caliente también 
+se ajusta en los controles del temporizador.
+5.
+Si la rotura está en secciones específicas, tomar las siguientes acciones:
+5.1.
+Inspeccionar los siguientes puntos antes de parar la sección :
+5.1.1. Chequear si el premolde se levanta al cerrar, esto puede originarse 
+por:
+ü
+Mecanismo de pistón alto o bajo: se debe parar la sección presionando el botón 
+colocado para este fin en los controles de la caja Soc y/o Consola de control electrónico 
+y cambiar al   estado manual en el switch de dicha caja, si está  alto graduando la 
+presión de la aguja de la subida del pistón en el bloque de válvulas con una llave 
+asignada para las válvulas de ¾" y ½"  igualmente la subida de la guía.
+ü
+Proceder a sacar el pasador de la bisagra con el invertido en la posición atrás 
+moviendo el mecanismo de pistón hasta el punto correcto, girar el brazo de la 
+bisagra y dar la altura correcta, usando una llave de 9/16.
+ü
+Si el invertido está desalineado, parar la sección presionando el botón de 
+parada de dicha sección en los controles de la Caja Soc y/o Consola de control 
+electrónico , retirar coronas de la  sección, introducir los calibres y alinear los brazos 
+del invertido, aflojar los   tornillos  del brazo que se va a calibrar con la llave  ¾   y  
+llevar  el brazo a la medida del calibre golpeando suavemente con un martillo, al 
+lograr alinearlo apretar de nuevo el tornillo, colocar las coronas y arrancar la sección 
+presionando el botón para tal fin en la Caja Soc y/o Consola de control electrónico.
+5.1.2. El tiempo de bajada de la guía y baffle 2 deben ser iguales, de no 
+ser así ajustarlos en los controles de la Caja Soc y/o Consola de control electrónico . 
+Chequear cual de los tiempos se  encuentra fuera de rango, llevar el controlador 
+hasta la posición del  mecanismo desajustado y ajustarlo al tiempo requerido .
+5.1.3. Porta baffle con alta velocidad, este no debe golpear el premolde, 
+si lo golpea ajustarlo en las válvulas ubicadas en la parte de atrás del premolde de la 
+máquina. Ajustarlo con llave  del bloque de válvulas. 
+
+5.1.4. Tiempo entre baffle 2 y abre premolde debe estar entre 8-12 
+grados, si no lo está ajustarlo en los controles de la Caja Soc y/o Consola de control 
+electrónico .
+5.1.5. Calibración del invertido debe existir una holgura de 1/16" entre la  
+corona y el molde, colocar calibración de dicho espesor de ser necesario.
+5.1.6. Amortiguación del invertido, no debe caer bruscamente se debe 
+ajustar a través de las válvulas de agujas utilizando una llave ¾ o la llave de bloque 
+de válvulas.
+5.1.7. Amortiguación del porta bomba, no debe caer bruscamente sobre 
+el molde, de ser así corregir a través de agujas en bloque de válvulas con la llave 
+destinada para este uso.
+5.1.8. Carrete del invertido, no debe abrir bruscamente, si lo hace 
+ajustarlo manualmente en su propio mecanismo, los lados deben tener la misma 
+altura entre 5/16” a 1/2”.
+5.1.9. Abertura del molde, si dicha abertura es muy brusca ajustar en las 
+válvulas de la sección respectiva con la llave destinada para este uso.
+5.1.10. Amortiguación de la pinza, debe caer suavemente, ajustar de ser 
+necesario en los amortiguadores del mecanismo de la pinza .
+5.1.11. Verificar si la pinza esta alta o baja, ajustar la altura en el 
+mecanismo de ser necesario.
+5.1.12. Porta fondo alto o bajo, ajustar por su mecanismo de ser 
+necesario.
+5.2.
+Si tienen apariencia por temperatura, trabajar con los aires de 
+enfriamiento de las coronas donde esté ubicada la rotura ajustando las compuertas 
+del aire, cerrar las compuertas si debemos disminuir el aire y abrirlas en caso 
+contrario.
+6.
+Si la rotura persiste a pesar de haber hecho las correcciones según las 
+inspecciones anteriores, se debe proceder a identificar si la rotura está saliendo 
+antes o después que el parisón es entregado al molde .
+6.1.
+Antes de que el parisón sea entregado al molde se deben considerar las 
+siguientes causas:
+6.1.1. Tiempo de soplo de asentamiento muy largo, se verifica en la caja 
+soc y/o Consola de control electrónico .
+
+6.1.2. Tiempo de pistón muy largo, se verifica en la caja Soc y/o Consola 
+de control electrónico .
+6.1.3. Tiempo de cierre premolde, se verifica en la caja Soc y/o Consola 
+de control electrónico .
+6.1.4. Mal ajuste del premolde-corona, cambiar dichas piezas, asegurar 
+que las piezas a cambiar estén bien ajustadas.
+6.2.
+Después de que el parisón sea entregado al molde se deben considerar 
+las siguientes causas:
+6.2.1. Diámetro de la pinza, si el diámetro de la pinza no es el adecuado 
+se debe cambiar:
+ü
+Para cambiar se chequea la pinza de repuesto, se verifica que esta esté a 
+medida.
+ü
+Parar la sección presionando el botón de parada en los controles de la caja Soc 
+y/o Consola de control electrónico ,  
+ü
+Retira los tornillos de seguridad de la pinza, luego retirar la pinza a cambiar y 
+coloca la nueva pinza, aprieta los tornillos de seguridad y arranca la sección.
+6.2.2. Cuello filoso en el molde.  En este caso se debe cambiar el molde; 
+para cambiar el molde en primer lugar se debe parar la sección, llevar el  invertido 
+hacia la parte de atrás de la máquina, retirar el molde e introducir el nuevo  molde en 
+la bisagra para luego arrancar la sección presionando el botón  colocado para tal fin 
+en la caja Soc y/o Consola de control electrónico .
+6.2.3. Material de la pinza, chequear el acabado de esta por posibles 
+irregularidades. En este caso cambiar la pinza:
+ü
+Para cambiar se chequea la pinza de repuesto, se verifica que esta esté a 
+medida.
+ü
+Parar la sección presionando el botón de parada en los controles de la caja Soc 
+y/o Consola de control electrónico ,  
+ü
+Retira los tornillos de seguridad de la pinza, luego retirar la pinza a cambiar y 
+coloca la nueva pinza, aprieta los tornillos de seguridad y arranca la sección.
+6.2.4. Choque térmico producido por desgaste de los carbones 
+separadores de la pinza, chequear visualmente la pinza para evitar dicha causa del 
+defecto. En el caso de producirse el desgaste cambiar la pinza, ver paso 6.2.1.
+
+CORREGIR ROTURA DE BASE
+1.
+Revisar si es defecto de máquina y proceder de la siguiente manera :
+1.1. Apertura de molde muy fuerte, ajustarla en su válvula respectiva utilizando 
+una llave ajustable, o plato de fondo alto.
+1.2. Chequear si las Bisagras se encuentran  desgastadas, de ser así 
+cambiarlas. 
+1.3. Demasiado aire en los moldes:
+1.3.1. Verificar que la altura de la abertura por donde sale el aire de 
+enfriamiento del molde esté a una pulgada (1”) del fondo, si está a menos de una 
+pulgada (1”) el aire se puede introducir a través del fondo hacia el interior del molde 
+quedando atrapado al momento de cerrarse, formándose una cámara de aire que al 
+momento de ser aplicado el soplo final no deja formar las paredes del envase, en 
+este caso se debe aflojar el tornillo de seguridad de la torre de enfriamiento para 
+ajustar las piezas de dicha torre y colocar la abertura que permite el paso de aire a 
+una pulgada (1”) (aprox.) del fondo.
+1.3.2. Si el aire de enfriamiento es suministrado por orificios que están en 
+las bisagras del molde, verificar si la ubicación de estos orificios está muy cerca del 
+fondo del envase o entre la unión de las paredes del molde, si esto es cierto, origina 
+que el aire se introduzca hacia el interior del molde quedando atrapado al momento 
+de cerrarse, formándose una cámara de aire que al momento de ser aplicado el 
+soplo final no deja formar las paredes del envase, para corregir el defecto se debe 
+proceder a ajustar los orificios que estén cerca del fondo y los que estén cerca de la 
+unión de las paredes del molde girando el fondo de manera que los orificios del aire 
+de enfriamiento no se encuentren cerca de la unión de las dos caras del molde .
+1.4. Molde caliente: verificar que las paredes del molde no presenten un color 
+rojizo, ya que es indicativo que está recalentado y puede originar que las paredes del 
+envase no se formen correctamente al momento de ser aplicado el soplo final, este 
+recalentamiento puede ser causado por:
+1.4.1. Estar cerrada totalmente la compuerta que regula el paso del aire 
+hacia el molde. En este caso se abren las compuertas del aire de enfriamiento en la 
+medida que se   requiera.
+1.4.2. Posición incorrecta de las piezas de torre de enfriamiento del 
+molde. En este caso se procederá como sigue:
+ü
+Parar la sección presionando el botón colocado para ese fin en la caja Soc y/o 
+Consola de control electrónico .
+
+ü
+Aflojar el tornillo de seguridad de las piezas de la torre de enfriamiento con una 
+llave ¾".
+ü
+Sacar las piezas de la torre de enfriamiento, si la base de la torre se encuentra 
+floja ajustarla con una llave “T” de  ¾".
+ü
+Acomodar las piezas de la torre de enfriamiento a la altura necesaria .
+ü
+Colocar el tornillo de seguridad de las piezas de la torre de enfriamiento .
+ü
+Arrancar la sección halando el botón para dicho fin en los controles de la caja 
+Soc y/o Consola de control electrónico .
+1.5. Demasiada presión del soplo final, ajustar por línea de la máquina.  Mover 
+manualmente chequeando el manómetro que se encuentra en el lateral derecho de 
+la máquina vista desde el lado del molde.
+1.6. Cabeza de soplo desalineada.
+1.7. Cilindro del pistón demasiado alto, si esto ocurre ajustarlo utilizando un 
+dado de medida 9/16 en el tornillo de la altura ubicado en su mecanismo.
+1.8.Sacador muy rápido, suelto o muy pequeño. Si está muy rápido se ajusta en 
+el bloque de válvulas con una llave ajustable, si está suelto apretar los tornillos de su 
+mecanismo con una llave allen de 1/4" y si es muy pequeño se debe cambiarla 
+Pinza.
+1.9. Diámetro del cuello del premolde o molde demasiado grande. De suceder 
+esto se debe cambiar el premolde o molde.
+1.10. Brazo del molde desgastado, de ser así cambiarlo.
+1.11. Ajustar la válvula de enfriamiento interno.
+1.12. Cabeza de soplo apretada, ajustarla utilizando la llave indicada (llave de 
+bloque de válvulas).
+1.13. Eslabón del premolde desgastado o desajustado. Cambiarlo de la 
+siguiente forma:
+ü
+Parar la sección presionando el botón colocado para ese fin en los controles de 
+la caja Soc y/o Consola de control electrónico .
+ü
+Aflojar el tornillo de seguridad del cacho o deflector utilizando una llave 
+ajustable.
+ü
+Sacar los pasadores y cambiar el eslabón desgastado por uno nuevo .
+ü
+Colocar los pasadores.
+ü
+Apretar el tornillo de seguridad del cacho  o deflector utilizando la llave ajustable .
+1.14. Transferencia muy alta, chequear altura del invertido con una galga de 
+1/32”.
+
+2.
+El defecto continua se procede a corregir defectos de equipo :
+2.1. Radio del hombro muy filoso. Si esto sucede cambiar el molde de la 
+siguiente manera:
+ü
+Parar la sección presionando el botón colocado para ese fin en la caja Soc y/o 
+Consola de control electrónico .
+ü
+Colocar los controles de la caja Soc de  modo automático a modo manual .
+ü
+Sacar el molde y cambiarlo.
+ü
+Colocar  los controles de nuevo en el modo automático .  
+ü
+Arrancar la sección oprimiendo el botón  colocado para ese fin en los controles 
+de la caja Soc y/o Consola de control electrónico .
+2.2. Plato del hombro demasiado ajustado en el registro del molde,  para ello 
+ajustar el mecanismo de fondo del molde, utilizando una llave ajustable  indicada.
+3.
+El defecto continua se procede a corregir defectos del alimentador :
+3.1. Gota demasiado puntiaguda: ajustar la llave de la ponchera (sobremonta) 
+para corregir el defecto.
+4.
+Una vez corregido el defecto, informar a los involucrados, cual fue la acción 
+tomada y cualquier otra información importante para evitar que el defecto se 
+presente nuevamente. La información debe transmitirla la persona que realice la 
+corrección del defecto ocurrido en su turno correspondiente .
+
+CORREGIR ROTURA DE HOMBRO
+1.
+Se debe identificar en primer lugar las causas del defecto, si es por causa de la 
+máquina se procede como sigue:
+1.1. Demasiada presión del soplo final, si es este el caso se debe bajar la 
+presión.
+1.2. Plato de fondo desajustado, proceder ha ajustarlo de la siguiente forma:
+ü
+Para la sección presionando el botón colocado para ese fin en la caja Soc y/o 
+Consola de control electrónico .
+ü
+Colocar los controles de la caja Soc y/o Consola de control electrónico  de modo 
+automático de modo manual.
+ü
+Abrir el molde y proceder a sacar los fondos.
+ü
+Asegurarse que el porta fondo esta centrado con la guía que esta en el 
+mecanismo, ajustar bien la tuerca mariposa.
+ü
+Dar la altura correcta.      
+ü
+Colocar los controles de nuevo en el modo automático .
+ü
+Arrancar la sección presionando el botón colocado para ese fin en los controles 
+de la caja Soc y/o Consola de control electrónico .
+1.3. Quijadas de pinzas muy bajas, pegando en el hombro, si es este el caso 
+graduar altura.
+1.4. Cabeza de soplo demasiado apretada en el molde, de ser este el caso 
+ejecutar las siguientes actividades.
+ü
+Para la sección presionando el botón colocado para ese fin en la caja Soc y/o 
+Consola de control electrónico .
+ü
+Colocar los controles de la caja Soc y/o Consola de control electrónico  de modo 
+automático de modo manual.
+ü
+Colocar el controlador en le indicador del molde y cerrado.
+ü
+Colocar el controlador de la caja Soc y/o Consola de control electrónico  en el 
+indicador del mecanismo de la cabeza de soplo y bajarla.
+ü
+Aflojar el tornillo de ajuste de la cabeza de soplo y alinearle con el centro del 
+molde (ver circulo en la tapa del molde) colocando tacos de alineación.
+ü
+Colocar el controlador de la caja Soc y/o Consola de control electrónico  en el 
+indicador del mecanismo de la cabeza de soplo y subirla.
+ü
+Colocar el controlador en el indicador del molde y abrirlo.
+ü
+Colocar los controles de nuevo en el modo automático .
+ü
+Arrancar la sección presionando el botón colocado para ese fin en los controles 
+de la caja Soc y/o Consola de control electrónico.
+2.
+Si persiste el defecto revisar las causas por equipos como sigue:
+
+2.1. Molde caliente: verificar que las paredes del molde no presenten un color 
+rojizo, ya que es indicativo que está recalentado, este recalentamiento puede ser 
+causado por:
+2.1.1. Estar cerrada totalmente la compuerta que regula el paso del aire 
+hacia el molde. En este caso se abren las compuertas del aire de enfriamiento en la 
+medida que se   requiera.
+2.1.2. Posición incorrecta de las piezas de torre de enfriamiento del 
+molde. En este caso se procederá como sigue:
+ü
+Parar la sección presionando el botón colocado para ese fin en la caja Soc y/o 
+Consola de control electrónico .
+ü
+Aflojar el tornillo de seguridad de las piezas de la torre de enfriamiento con una 
+llave ¾".
+ü
+Sacar las piezas de la torre de enfriamiento, si la base de la torre se encuentra 
+floja ajustarla con una llave “T” de  ¾".
+ü
+Acomodar las piezas de la torre de enfriamiento a la altura necesaria .
+ü
+Colocar el tornillo de seguridad de las piezas de la torre de enfriamiento .
+ü
+Arrancar la sección halando el botón para dicho fin en los controles de la caja 
+Soc y/o Consola de control electrónico .
+2.1.3. Orificio de la torre de enfriamiento tapado. Este se tapa cuando le 
+cae vidrio, en este caso destaparlo, proceder de la siguiente forma:
+ü
+Parar la sección presionando el botón colocado para ese fin en la caja Soc y/o 
+Consola de control electrónico .
+ü
+Aflojar el tornillo de seguridad de las piezas de la torre de enfriamiento con una 
+llave ¾".
+ü
+Sacar las piezas de la torre de enfriamiento, si la base de la torre se encuentra 
+floja ajustarla con una llave “T” de  ¾".
+ü
+Acomodar las piezas de la torre de enfriamiento a la altura necesaria .
+ü
+Colocar el tornillo de seguridad de las piezas de la torre de enfriamiento .
+2.1.4. Tiempos  críticos en la abertura del molde, cabeza de soplo. , para 
+ello cortar presión 10 grados antes de abrir el molde y soplo final, 10 grados antes 
+de abrir el molde. 
+2.2. Brazo de molde desgastado, en este caso se debe cambiarlo.
+3.
+Una vez corregido el defecto, informar a los involucrados, cual fue la acción 
+tomada y cualquier otra información importante para evitar que el defecto se 
+presente nuevamente. La información debe transmitirla la persona que realice la 
+corrección del defecto ocurrido en su turno correspondiente .
+
+CORREGIR ROTURAS POR PRESIÓN O CALOR
+1.
+Revisar en primer lugar las causas por defecto de máquina y proceder como 
+sigue:
+1.1. Presión del soplo final abierta después que se abre el molde o demasiada 
+presión en el soplo final.
+1.2. Fijación incorrecta del aire.
+2.
+Si el defecto continúa revisar los defectos del equipo y proceder según el 
+defecto:
+2.1. Ventilación de los moldes incorrecta: 
+2.1.1. Demasiado aire en los moldes:
+2.1.1.1. Verificar que la altura de la abertura por donde sale el aire 
+de enfriamiento del molde esté a una pulgada (1”) del fondo, si está a menos de una 
+pulgada (1”) el aire se puede introducir a través del fondo hacia el interior del molde 
+quedando atrapado al momento de cerrarse, formándose una cámara de aire que al 
+momento de ser aplicado el soplo final no deja formar las paredes del envase, en 
+este caso se debe aflojar el tornillo de seguridad de la torre de enfriamiento para 
+ajustar las piezas de dicha torre y colocar la abertura que permite el paso de aire a 
+una pulgada (1”) (aprox.) del fondo.
+2.1.2. Molde caliente: verificar que las paredes del molde no presenten 
+un color rojizo, ya que es indicativo que está recalentado y puede originar que las 
+paredes del envase no se formen correctamente al momento de ser aplicado el 
+soplo final, este recalentamiento puede ser causado por:
+2.1.2.1. Estar cerrada totalmente la compuerta que regula el paso 
+del aire hacia el molde. En este caso se abren las compuertas del aire de 
+enfriamiento en la medida que se   requiera.
+2.1.2.2. Posición incorrecta de las piezas de torre de enfriamiento 
+del molde. En este caso se procederá como sigue:
+ü
+Parar la sección presionando el botón colocado para ese fin en la caja Soc y/o 
+Consola de control electrónico .
+ü
+Aflojar el tornillo de seguridad de las piezas de la torre de enfriamiento con una 
+llave ¾".
+ü
+Sacar las piezas de la torre de enfriamiento, si la base de la torre se encuentra 
+floja ajustarla con una llave “T” de  ¾".
+ü
+Acomodar las piezas de la torre de enfriamiento a la altura necesaria .
+ü
+Colocar el tornillo de seguridad de las piezas de la torre de enfriamiento .
+
+ü
+Arrancar la sección halando el botón para dicho fin en los controles de la caja 
+Soc y/o Consola de control electrónico .
+2.1.2.3. Orificio de la torre de enfriamiento tapado. Este se tapa 
+cuando le cae vidrio, en este caso destaparlo golpeando el vidrio con una varilla de 
+hierro o acero hasta retirar todo  el vidrio.
+2.2.
+Costura áspera.
+3.
+Una vez corregido el defecto, informar a los involucrados, cual fue la acción 
+tomada y cualquier otra información importante para evitar que el defecto se 
+presente nuevamente. La información debe transmitirla la persona que realice la 
+corrección del defecto ocurrido en su turno correspondiente .
+
+CORREGIR VIDRIO FINO
+1.
+En primer lugar se chequera las causas del defecto por parte de la máquina  
+como se indica:
+1.1. Insuficiencia en el contra soplo. Se debe revisar en el manómetro respectivo 
+y si la presión del contra soplo es insuficiente aumentarla en su válvula respectiva .
+1.2. Carga incorrecta del vidrio. Este es producido por ser la gota muy larga o 
+muy corta, en este caso se debe ajustar el mecanismo de tijeras para lograr el 
+tamaño necesario de la gota.  Para ajustar las tijeras sólo tiene que mover el rache 
+que se utiliza para este fin que se encuentra en la base del mecanismo de las tijeras, 
+en el sentido de las agujas del reloj para subirlas y en el sentido contrario de las 
+agujas del reloj para bajarlas.
+1.3. Si el contra soplo está entrando muy tarde o es muy corto debemos 
+disminuir el tiempo de soplo de asentamiento  por grupo para que el tiempo del 
+contra soplo sea más largo y su duración sea mayor.
+1.4. Busque bajar tiempo de asentamiento por grupo. Ejemplo: tiempo viejo 
+40-80, tiempo nuevo 40-70.
+1.5. Soplo final muy tarde o muy temprano.
+2.
+Si el defecto continúa revisar el equipo:
+2.1. Hombro del premolde demasiado pequeño. Se debe cambiar el premolde 
+de la siguiente forma:
+ü
+Parar la sección presionando el botón de parada de la sección en los controles 
+de la caja Soc y/o Consola de control electrónico , tomando en cuenta que el invertido 
+quede en la parte delantera de la máquina.
+ü
+Retirar de la guía los premolde a cambiar y colocar los nuevos en la guía.
+ü
+Arrancar la sección halando el botón para tal fin en los controles de la caja Soc 
+y/o Consola de control electrónico .
+2.2. Ajuste de aire  inapropiado al equipo.
+2.3. Equipo sucio.
+3.
+Si el defecto continua verificar el alimentador:
+3.1. Vidrio caliente o frío.
+3.2. Temperatura del vidrio desigual.
+
+3.3. Forma de gota deficiente
+3.4. Temperatura desbalanceada en el equipo de premolde, usar termocupla 
+para chequear.
+4.
+Una vez corregido el defecto, informar a los involucrados, cual fue la acción 
+tomada y cualquier otra información importante para evitar que el defecto se 
+presente nuevamente. La información debe transmitirla la persona que realice la 
+corrección del defecto ocurrido en su turno correspondiente .
+
+CORREGIR EL ACABADO FALLO
+1.
+Cuando una sección se bloquee, se debe revisar de inmediato los o el baffle 
+para verificar que no estén tapados, de lo contrario deben cambiarse de la siguiente 
+manera:
+ü
+Parar la sección presionando el botón de parada de la sección en los controles 
+de la caja Soc y/o Consola de control electrónico .
+ü
+Sacar el seguro del baffle.
+ü
+Retirar el baffle que se va a cambiar y colocar el nuevo baffle en dicha sección .
+ü
+Colocar el seguro del baffle.
+ü
+Arrancar la sección presionando el botón para tal fin en los controles de la caja 
+Soc y/o Consola de control electrónico .
+2.
+Si el defecto continúa se deben revisar también los pistones con este mismo fin, 
+de estar tapados cambiarlos de la siguiente manera:
+ü
+Parar la sección presionando el botón de parada de la sección en los controles 
+de la caja Soc y/o Consola de control electrónico , tomando en cuenta que el invertido 
+quede en la parte delantera de la máquina.
+ü
+Sacar los platos de strike.
+ü
+Sacar la guía.
+ü
+Sacar el pistón a cambiar y colocar el nuevo pistón.
+ü
+Colocar guía.
+ü
+Colocar platos de strike.
+ü
+Arrancar la sección presionando el botón para tal fin en los controles de la caja 
+Soc y/o Consola de control electrónico .
+3.
+Si después de esto el defecto continúa se debe chequear la altura del pistón 
+para evitar que los premoldes se levanten, para ello proceder de la siguiente forma:
+ü
+Parar la sección presionando el botón de parada de la sección en los controles 
+de la caja Soc y/o Consola de control electrónico , tomando en cuenta que el invertido 
+quede en la parte delantera de la máquina.
+ü
+Visualizar la presión de la subida del pistón, si esta es muy alta ajustarla en el 
+bloque de válvulas de dicha sección.
+ü
+Arrancar la sección halando el botón para tal fin en los controles de la caja Soc 
+y/o Consola de control electrónico .
+4.
+Si el paso anterior está correcto y sigue el defecto, determinar si está fijo o si 
+sale por partes.
+4.1. Si sale por partes es posible que sea lubricación, verificar que se esté 
+exprimiendo bien la mopa al lubricar las coronas por detrás.
+4.2. Si está fijo se debe chequear el tiempo del soplo de asentamiento de la 
+
+sección o secciones que tengan el defecto, si no se encuentra en el tiempo correcto 
+ajustarlo en los controles de la caja Soc y/o Consola de control electrónico .
+5.
+Chequear la altura del porta-embudo, el cual debe tener 1/8" entre el embudo y 
+el porta-embudo, si la altura no es la deseada ajustar de la siguiente forma :
+ü
+Aflojar el tornillo del porta embudo.
+ü
+Golpear suavemente con un martillo el porta embudo hasta alcanzar la altura 
+deseada.
+ü
+Apretar el tornillo del porta embudo.
+6.
+Si aún persiste debe revisar la presión de asentamiento de la línea en el 
+manómetro de la máquina, si no se encuentra en la presión deseada ajustarlo en la 
+válvula respectiva utilizando una llave ajustable.
+7.
+Revise la manguera del aire del baffle (asentamiento) si tiene fugas de ser así 
+proceder a cambiarlo.
+8.
+Chequear los premoldes, si se encuentran muy sucios cambiarlos de la 
+siguiente forma:
+ü
+Parar la sección presionando el botón de parada de la sección en los controles 
+de la caja Soc y/o Consola de control electrónico , tomando en cuenta que el invertido 
+quede en la parte delantera de la máquina.
+ü
+Retirar de la guía los premolde a cambiar y colocar los nuevos en la guía.
+ü
+Arrancar la sección presionando el botón para tal fin en los controles de la caja 
+Soc y/o Consola de control electrónico .
+9.
+Revisar que el premolde  no esté caliente, ya que no dejaría bajar la carga, si es 
+así abrir más los ductos de los aires de enfriamiento de la máquina .
+10. Una vez corregido el defecto, informar a los involucrados, cual fue la acción 
+tomada y cualquier otra información importante para evitar que el defecto se 
+presente nuevamente. La información debe transmitirla la persona que realice la 
+corrección del defecto ocurrido en su turno correspondiente .
+
+CORREGIR ACABADO HINCHADO
+1.
+En primer lugar se debe chequear los defectos causados por la máquina :
+1.1. Fijación del acabado muy débil o Insuficiente soplo de asentamiento: se 
+debe chequear que esté saliendo suficiente aire por los orificios del baffle, para ello 
+se debe proceder de la siguiente manera:
+ü
+Parar la sección presionando el botón colocado para ese fin en los controles de 
+la caja Soc. 
+ü
+Colocar los controles de la caja Soc y/o Consola de control electrónico de modo 
+automático a  modo manual. Subir el switch que corresponde al soplo de 
+asentamiento.
+ü
+Colocar la mano en los orificios de aire y asegurarse que la presión de aire es 
+suficiente.
+ü
+Si alguno de los orificios se encuentran obstruidos se procede a cambiar el 
+baffle ya que es posible que estén tapados con vidrio frío .
+ü
+Si con los pasos anteriores la presión de aire  es insuficiente, proceder a 
+mandar a chequear  la válvula de asentamiento y la manguera de asentamiento .
+ü
+Colocar los controles de nuevo de modo automático.
+ü
+Arrancar la sección presionando el botón para ese fin en los controles de la caja 
+Soc y/o Consola de control electrónico .
+1.2. Fallas en el prensado. En el caso del prensado se debe proceder a: 
+1.2.1. Chequear la presión por sección y asegurarse que no sea menor a 
+10 libras, con la finalidad de que el acabado no salga muy blando .
+1.2.2. Incrementar el tiempo de prensado para endurecer el acabado .
+1.2.3. Chequear la presión de aire de enfriamiento del acabado en la 
+parte del premolde con su  manómetro respectivo e incrementar cuanto sea 
+necesario
+1.3. Contacto de pitón muy corto: Chequear el tiempo de contactos del pistón 
+con el vidrio, debe subirse 5 o 10 grados antes de la caída de la gota y salir 5 o 15 
+grados después de la salida del baffle, si se  encuentra fuera del rango ajustar los 
+tiempos en los controles de la caja Soc y/o Consola de control electrónico  de la 
+siguiente manera:
+ü
+Llevar el indicador hasta la posición del tiempo de contacto del pistón moviendo 
+la perilla colocada para ese fin en los controles de la caja Soc .
+ü
+Ajustar el valor del tiempo con la perilla respectiva.
+1.4. Si el defecto continúa ajustar el tiempo de bajada de la cabeza de soplo 
+(mas temprano) en los controles de la caja Soc y/o Consola de control electrónico  
+de la siguiente forma:
+
+ü
+Llevar el indicador hasta la posición del tiempo de la bajada de la cabeza de 
+soplo moviendo la perilla colocada para ese fin en los controles de la caja Soc y/o 
+Consola de control electrónico .
+ü
+Ajustar el valor del tiempo con la perilla respectiva.
+1.5. Si el defecto continúa chequear que la entrega sea correcta de lo contrario 
+ajustar los desviadores manualmente por medio de la manilla sujetadora .
+2.
+Si el defecto continúa se procede a corregir defectos de alineación :
+2.1. Cabeza de soplo desalineada:
+ü
+Parar la sección presionando el botón colocado para ese fin en la caja Soc y/o 
+Consola de control electrónico .
+ü
+Colocar los controles de la caja Soc y/o Consola de control electrónico  de modo 
+automático a modo manual.
+ü
+Colocar el controlador en el indicador del molde y cerrarlo.
+ü
+Colocar el controlador de la caja Soc y/o Consola de control electrónico  en el 
+indicador del mecanismo de la cabeza de soplo y bajarla.
+ü
+Aflojar el tornillo de ajuste de la cabeza de soplo y alinear con el centro del 
+molde (ver circulo en tapa de molde).
+ü
+Colocar  tapas de alineación.
+ü
+Colocar el controlador de la caja Soc y/o Consola de control electrónico  en el 
+indicador del mecanismo de la cabeza de soplo y subirla.
+ü
+Colocar el controlador en el indicador del molde y abrirlo.
+ü
+Colocar los controles de nuevo en el modo automático .
+ü
+Arrancar la sección presionando el botón colocado para ese fin en los controles 
+de la caja Soc y/o Consola de control electrónico .
+2.2. Ventilación de cabeza de soplo tapada. En caso de que se encuentre 
+tapada se debe cambiar la cabeza de soplo y revisar la manguera de enfriamiento, y 
+si la presión de enfriamiento en la línea baja, se debe incrementar 3 PSI más. 
+2.3. Pinzas muy apretadas, si este es el caso se deben cambiar.
+ 
+2.4. Cabeza de soplo llana: Chequear dimensiones del acabado, se debe tener 
+una tolerancia entre 8 a 15 milésimas más del tamaño especificado del acabado .
+2.5. Velocidad de máquina alta, en este caso se debe disminuir la misma.
+2.6. Vidrio muy caliente, si este es el caso se procede a disminuir la temperatura 
+del Forehearth.
+3.
+Una vez corregido el defecto, informar a los involucrados, cual fue la acción 
+tomada y cualquier otra información importante para evitar que el defecto se 
+
+presente nuevamente. La información debe transmitirla la persona que realice la 
+corrección del defecto ocurrido en su turno correspondiente .
+
+CORREGIR ACABADO OVALADO
+1.
+Si el defecto es causado por la máquina proceder de la siguiente manera :
+1.1. Acabado muy débil o insuficiente: Se debe chequear que en el soplo de 
+asentamiento esté saliendo suficiente aire por los orificios del baffle, para ello se 
+debe proceder de la siguiente manera:
+1.1.1. Parar la sección presionando el botón colocado para ese fin en los 
+controles de la caja Soc y/o Consola de control electrónico . 
+1.1.2. Colocar los controles de la caja Soc y/o Consola de control 
+electrónico  de modo automático a  modo manual. Subir el switch que corresponde al 
+soplo de asentamiento.
+1.1.3. Colocar la mano en los orificios de aire y asegurarse que la presión 
+de aire es suficiente.
+1.1.4. Si alguno de los orificios se encuentran obstruidos se procede a 
+cambiar el baffle ya que es posible que estén tapados con vidrio frío .
+1.1.5. Si con los pasos anteriores la presión de aire  es insuficiente, 
+proceder a mandar a chequear  la válvula de asentamiento y la manguera de 
+asentamiento.
+1.1.6. Colocar los controles de nuevo de modo automático.
+1.1.7. Arrancar la sección presionando el botón para ese fin en los 
+controles de la caja Soc y/o Consola de control electrónico .
+1.2.
+Cabeza de soplo desalineada:
+1.2.1. Parar la sección presionando el botón colocado para ese fin en la 
+caja Soc y/o Consola de control electrónico .
+1.2.2. Colocar los controles de la caja Soc y/o Consola de control 
+electrónico  de modo automático a modo manual.
+1.2.3. Colocar el controlador en el indicador del molde y cerrarlo.
+1.2.4. Colocar el controlador de la caja Soc y/o Consola de control 
+electrónico en el indicador del mecanismo de la cabeza de soplo y bajarla .
+1.2.5. Aflojar el tornillo de ajuste de la cabeza de soplo y alinear con el 
+centro del molde (ver circulo en tapa de molde).
+
+1.2.6. Colocar  tapas de alineación.
+1.2.7. Colocar el controlador de la caja Soc y/o Consola de control 
+electrónico en el indicador del mecanismo de la cabeza de soplo y subirla .
+1.2.8. Colocar el controlador en el indicador del molde y abrirlo.
+1.2.9. Colocar los controles de nuevo en el modo automático .
+1.2.10. Arrancar la sección presionando el botón colocado para ese fin en 
+los controles de la caja Soc y/o Consola de control electrónico .
+1.3.
+Contacto de pistón muy corto: Chequear el tiempo de contacto del Pistón 
+con el vidrio, debe subir  5 o 10 grados antes de la caída de la gota y salir 5 o 15 
+grados después de la salida del baffle 2, si se encuentra fuera de rango ajustar los 
+tiempos en los controles de la caja Soc y/o Consola de control electrónico de la 
+siguiente manera:
+1.3.1. Llevar el indicador hasta la posición del tiempo de la bajada de la 
+cabeza de soplo moviendo la perilla colocada para ese fin en los controles de la caja 
+Soc y/o Consola de control electrónico .
+1.3.2. Ajustar el valor del tiempo con la perilla respectiva.
+1.4.
+Tiempo de Pinza mal ajustado.
+1.5.
+Mala transferencia: Transferencia del parisón muy rápida, chequear 
+visualmente el desplazamiento que tiene el invertido cuando entrega el parisón al 
+molde, si está muy rápido, hacer el ajuste en el bloque de válvula con la llave de 
+ajuste del Bloque de válvulas, aflojar la contratuerca y girar el tornillo en el sentido de 
+las agujas del reloj, para disminuir la velocidad del mecanismo, la aguja de ajuste 
+está colocada en la posición # 5, contando de derecha a izquierda en el bloque de 
+válvula de la sección afectada, esto con el fin de disminuir la posibilidad de producir 
+fondo desigual que a la larga se trasforma en un inclinado .
+2.
+Si el defecto continúa chequear los equipos siguientes:
+2.1. Quijadas de las Pinza muy pequeñas o fuera de forma .
+2.2. Brazos de invertido dañado (flejes vencidos).
+2.3. Cabezas de soplo muy llanas 
+2.4. Ventilación de cabeza de soplo tapadas, en este caso se debe cambiar la 
+cabeza de soplo y revisar la manguera de enfriamiento, y la presión de enfriamiento.
+
+3.
+Velocidad de máquina alta:  Como último recurso para mejorar el ovalado, se 
+debe bajar velocidad a la máquina en un rango entre uno y tres cortes.
+
+CORREGIR ACABADO DESCENTRADO
+1.
+Debemos en primer lugar chequear las causas derivadas de la máquina de la 
+siguiente forma:
+1.1.
+Alineación de la cabeza de soplo sobre el tope del molde, proceder de la 
+siguiente manera:
+ü
+Parar la sección presionando el botón colocado para ese fin en la caja Soc y/o 
+Consola de control electrónico .
+ü
+Colocar los controles de la caja Soc y/o Consola de control electrónico de modo 
+automático a modo manual.
+ü
+Colocar el controlador en el indicador del molde y cerrarlo.
+ü
+Colocar el controlador de la caja Soc y/o Consola de control electrónico en el 
+indicador del mecanismo de la cabeza de soplo y bajarla.
+ü
+Aflojar el tornillo de ajuste de la cabeza de soplo y alinear con el centro del 
+molde (ver circulo en tapa de molde).
+ü
+Colocar  la cabeza de soplo de alineación.
+ü
+Colocar el controlador de la caja Soc y/o Consola de control electrónico en el 
+indicador del mecanismo de la cabeza de soplo y subirla.
+ü
+Colocar el controlador en el indicador del molde y abrirlo.
+ü
+Colocar los controles de nuevo en el modo automático .
+ü
+Arrancar la sección presionando el botón colocado para ese fin en los controles 
+de la caja Soc y/o Consola de control electrónico .
+1.2.
+Acabado no formado apropiadamente, fijación del acabado muy débil o 
+insuficiente soplo de asentamiento: se debe chequear que esté saliendo suficiente 
+aire por los orificios del baffle, para ello se debe proceder de la siguiente manera:
+ü
+Parar la sección presionando el botón colocado para ese fin en los controles de 
+la caja Soc y/o Consola de control electrónico . 
+ü
+Colocar los controles de la caja Soc y/o Consola de control electrónico de modo 
+automático a  modo manual. Subir el switch que corresponde al soplo de 
+asentamiento.
+ü
+Colocar la mano en los orificios de aire y asegurarse que la presión de aire es 
+suficiente.
+ü
+Si alguno de los orificios se encuentran obstruidos se procede a cambiar el 
+baffle ya que es posible que estén tapados con vidrio frío .
+ü
+Si con los pasos anteriores la presión de aire  es insuficiente, proceder a 
+mandar a chequear  la válvula de asentamiento y la manguera de asentamiento .
+ü
+Colocar los controles de nuevo de modo automático.
+ü
+Arrancar la sección presionando el botón para ese fin en los controles de la caja 
+Soc y/o Consola de control electrónico .
+2.
+Si luego de esto el defecto continúa proceder  a chequear :
+
+2.1.
+Altura de corona con el molde, en este caso proceder de la siguiente 
+manera:
+ü
+Parar la sección presionando el botón colocado para ese fin en los controles de 
+la caja Soc y/o Consola de control electrónico .
+ü
+Colocar los controles de la caja Soc y/o Consola de control electrónico de modo 
+automático a modo manual. 
+ü
+Colocar el controlador en el indicador del molde y cerrarlo.
+ü
+Colocar el controlador de la caja de Soc y/o Consola de control electrónico en el 
+indicador del mecanismo de corona y bajarla.
+ü
+Aflojar el tornillo de ajuste de la corona, alinearla con el centro del molde 
+colocando tacos de alineación. Y sacarlas
+ü
+Colocar el controlador de la caja de Soc y/o Consola de control electrónico en el 
+indicador del mecanismo de corona y subirlo.
+ü
+Colocar el controlador en el indicador del molde y abrirlo.
+ü
+Colocar coronas nuevas.
+ü
+Colocar de nuevo los controles de la caja de Soc en el modo automático .
+ü
+Arrancar la sección presionando el botón colocado para ese fin en la caja Soc 
+y/o Consola de control electrónico .
+2.2.
+Cuello de molde muy grande, este caso se debe cambiar el molde la 
+siguiente manera:
+ü
+Parar la sección presionando el botón colocado para ese fin en los controles de 
+la caja Soc y/o Consola de control electrónico .
+ü
+Colocar los controles de la caja Soc y/o Consola de control electrónico de modo 
+automático a modo manual. 
+ü
+Abrir el molde en el switch que le corresponde.
+ü
+Sacar el molde de la bisagra.
+ü
+Colocar el nuevo molde en la bisagra.
+ü
+Colocar de nuevo los controles de la caja de Soc y/o Consola de control 
+electrónico en el modo automático.
+ü
+Arrancar la sección presionando el botón colocado para ese fin en la caja Soc 
+y/o Consola de control electrónico.
+2.3.
+Coronas demasiado calientes: verificar que las paredes de la corona no 
+presenten un color rojizo, ya que es indicativo que esta recalentado y puede ser 
+causado por:
+2.3.1. Estar cerrada totalmente la compuerta que regula el paso del aire 
+hacia la corona. En este caso se abren las compuertas de aire de enfriamiento en la 
+medida que se requiera.
+2.3.2. Posición incorrecta de las piezas de la torre de enfriamiento de la 
+corona. En este caso se procede de la siguiente manera:
+
+ü
+Parar la sección presionando el botón para ese fin en la caja Soc y /o Consola de 
+control electrónico .
+ü
+Aflojar el tornillo de seguridad de las piezas de la torre de enfriamiento con una 
+llave ¾".
+ü
+Sacar las piezas de la torre de enfriamiento, si la base de la torre se encuentra 
+floja ajustarla con una llave T de ¾".
+ü
+Acomodar las piezas de la torre de enfriamiento a la altura necesaria .
+ü
+Colocar el tornillo de aseguramiento de las piezas de la torre de enfriamiento .
+ü
+Arrancar la sección presionando el botón para dicho fin en la caja Soc y/o 
+Consola de control electrónico .  
+3.
+Una vez corregido el defecto, informar a los involucrados, cual fue la acción 
+tomada y cualquier otra información importante para evitar que el defecto se 
+presente nuevamente. La información debe transmitirla la persona que realice la 
+corrección del defecto ocurrido en su turno correspondiente .
+
+CORREGIR HOMBRO CAÍDO
+1.
+En primer lugar hay que revisar las causa por defecto de la máquina :
+1.1.
+Demasiado contra soplo haciendo el parisón muy duro, verificar en el 
+resumen de temporización que esté entrando lo más temprano posible para 
+asegurar una buena consistencia en el parisón y que no se deforme al momento de 
+realizar la transferencia hacia el molde. 
+1.2.
+Tiempo de recalentamiento muy corto.
+1.3.
+Soplo final adelantado, verificar el resumen de temporización que el soplo 
+final no este entrando antes, si es afirmativo origina que el envase se deforme, esto 
+se corrige colocando el tiempo de soplo final más tarde .
+1.4.
+La cabeza de soplo no se asienta correctamente.
+ü
+Parar la sección presionando el botón colocado para ese fin en la caja Soc y/o 
+Consola de control electrónico .
+ü
+Colocar los controles de la caja Soc y/o Consola de control electrónico de modo 
+automático a modo manual.
+ü
+Colocar el controlador en el indicador del molde y cerrarlo.
+ü
+Colocar el controlador de la caja Soc y/o Consola de control electrónico en el 
+indicador del mecanismo de la cabeza de soplo y bajarla.
+ü
+Colocar  tapas de alineación.
+ü
+Aflojar el tornillo de ajuste de la cabeza de soplo y alinear con el centro del 
+molde (ver circulo en tapa de molde).
+ü
+Colocar el controlador de la caja Soc y/o Consola de control electrónico en el 
+indicador del mecanismo de la cabeza de soplo y subirla.
+ü
+Colocar el controlador en el indicador del molde y abrirlo.
+ü
+Colocar los controles de nuevo en el modo automático .
+ü
+Arrancar la sección presionando el botón colocado para ese fin en los controles 
+de la caja Soc y/o Consola de control electrónico .
+1.5.
+Poca presión en el soplo final de la sección origina que las paredes del 
+molde no se formen correctamente, se debe revisar:
+1.5.1. El porta bomba no esté tapado, en caso afirmativo cambiarlo de la 
+siguiente forma:
+ü
+Parar la sección presionando el botón colocado para ese fin en la caja Soc y/o 
+Consola de control electrónico .
+ü
+Colocar los controles de la caja Soc y/o Consola de control electrónico de modo 
+automático a modo manual.
+ü
+Colocar el controlador en el indicador del molde y cerrarlo.
+ü
+Colocar el controlador de la caja Soc y/o Consola de control electrónico en el 
+
+indicador del mecanismo de la cabeza de soplo y bajarla.
+ü
+Aflojar el tornillo de ajuste del porta-bomba, sacarlo y reemplazarlo por el 
+repuesto.
+ü
+Calibrar el portabombas, para esto se introduce los calibres que  permiten 
+verificar si el portabombas es el adecuado y apretar el tornillo de ajuste de la misma .
+ü
+Colocar el controlador de la caja Soc y/o Consola de control electrónico en el 
+indicador del mecanismo de la cabeza de soplo y subirla.
+ü
+Sacar calibres.
+ü
+Colocar el controlador en el indicador del molde y abrirlo.
+ü
+Colocar la cabeza de soplo.
+ü
+Colocar los controles de nuevo en el modo automático .
+ü
+Arrancar la sección  presionando el botón colocado para ese fin en los controles 
+de la caja Soc y/o Consola de control electrónico .
+1.5.2. Válvula del soplo final pegado, en caso afirmativo proceder a 
+lubricar o a cambiarla.
+ü
+Parar la sección presionando el botón colocado para ese fin en la caja Soc y/o 
+Consola de control electrónico .
+ü
+Colocar los controles de la caja Soc y/o Consola de control electrónico  de modo 
+automático a modo manual.
+ü
+Activar el pulsador del soplo final para verificar que la válvula no este tapada o 
+pegada.
+ü
+Proceder a purgar la válvula, sacar el tornillo de la válvula y poner una gotas de 
+aceite dentro de la misma, para luego activar la válvula de modo manual por medio 
+de la caja Soc y/o Consola de control electrónico .
+ü
+Colocar el tornillo de la válvula y verificar la válvula si trabaja correctamente 
+continuar.
+ü
+En caso contrario cambiarla.  En primer lugar cerrar la válvula, retirar las 
+mangueras, aflojar los tornillos y retirar la válvula.  
+Colocar la nueva válvula, asegurar los tornillos y colocar las mangueras antes de 
+abrir la misma.
+1.5.3. Fuga de aire en las mangueras, en caso afirmativo proceder a 
+ajustarlas en sus respectivas conexiones o a cambiarlas si están rotas .
+1.6.
+Quijadas sacadoras muy bajas.
+2.
+Si el defecto persiste chequear las fallas de los equipos de la siguiente manera :
+2.1.
+Moldes sucios.
+2.2.
+Molde caliente: verificar que las paredes del molde no presenten un color 
+rojizo, ya que es indicativo que está recalentado y puede originar que las paredes del 
+envase no se formen correctamente al momento de ser aplicado el soplo final, este 
+
+recalentamiento puede ser causado por:
+2.2.1. Estar cerrada totalmente la compuerta que regula el paso del aire 
+hacia el molde. En este caso se abren las compuertas del aire de enfriamiento en la 
+medida que se   requiera.
+2.2.2. Posición incorrecta de las piezas de torre de enfriamiento del 
+molde. En este caso se procederá como sigue:
+ü
+Parar la sección presionando el botón colocado para ese fin en la caja Soc y/o 
+Consola de control electrónico .
+ü
+Aflojar el tornillo de seguridad de las piezas de la torre de enfriamiento con una 
+llave ¾".
+ü
+Sacar las piezas de la torre de enfriamiento, si la base de la torre se encuentra 
+floja ajustarla con una llave “T” de  ¾".
+ü
+Acomodar las piezas de la torre de enfriamiento a la altura necesaria .
+ü
+Colocar el tornillo de seguridad de las piezas de la torre de enfriamiento .
+ü
+Arrancar la sección halando el botón para dicho fin en los controles de la caja 
+Soc y/o Consola de control electrónico .
+2.2.3. Orificio de la torre de enfriamiento tapado. Este se tapa cuando le 
+cae vidrio, en este caso destaparlo como se describe a continuación :
+ü
+Parar la sección presionando el botón colocado para ese fin en la caja Soc y/o 
+Consola de control electrónico .
+ü
+Aflojar el tornillo de seguridad de las piezas de la torre de enfriamiento con una 
+llave ¾".
+ü
+Sacar las piezas de la torre de enfriamiento, si la base de la torre se encuentra 
+floja ajustarla con una llave “T” de  ¾".
+ü
+Acomodar las piezas de la torre de enfriamiento a la altura necesaria .
+ü
+Colocar el tornillo de seguridad de las piezas de la torre de enfriamiento .
+2.3.
+Premoldes fríos, esto origina una mala transferencia del parisón hacia el 
+molde ya que se deforma y al momento de aplicar el soplo final no se forman bien 
+las paredes del envase, para calentar el premolde proceder a cerrar gradualmente la 
+compuerta de la torre de enfriamiento del mismo, colocar las mangueras del 
+manómetro en los orificios de las tapas de las torres y verificar que la presión de aire 
+en ambos lados sea igual, de lo contrario ajustar abriendo o cerrando las 
+compuertas respectivas.
+2.4.
+Demasiado aire en los moldes:
+2.4.1. Verificar que la altura de la abertura por donde sale el aire de 
+enfriamiento del molde esté a una pulgada (1”) del fondo, si está a menos de una 
+pulgada (1”) el aire se puede introducir a través del fondo hacia el interior del molde 
+quedando atrapado al momento de cerrarse, formándose una cámara de aire que al 
+
+momento de ser aplicado el soplo final no deja formar las paredes del envase, en 
+este caso se debe aflojar el tornillo de seguridad de la torre de enfriamiento para 
+ajustar las piezas de dicha torre y colocar la abertura que permite el paso de aire a 
+una pulgada (1”) (aprox.) del fondo.
+2.4.2. Si el aire de enfriamiento es suministrado por orificios que están en 
+las bisagras del molde, verificar si la ubicación de estos orificios está muy cerca del 
+fondo del envase o entre la unión de las paredes del molde, si esto es cierto, origina 
+que el aire se introduzca hacia el interior del molde quedando atrapado al momento 
+de cerrarse, formándose una cámara de aire que al momento de ser aplicado el 
+soplo final no deja formar las paredes del envase, para corregir el defecto se debe 
+proceder a ajustar los orificios que estén cerca del fondo y los que estén cerca de la 
+unión de las paredes del molde girando el fondo de manera que los orificios del aire 
+de enfriamiento no se encuentren cerca de la unión de las dos caras del molde .
+2.5.
+Cabeza de soplo tapada, en este caso se deben cambiar y revisar la 
+manguera de enfriamiento y la presión de enfriamiento en la línea .
+2.6.
+Demasiada ventilación en la cabeza de soplo y se introduce en el interior 
+del molde, proceder a cerrar gradualmente la válvula que regula este aire y verificar 
+que la presión de aire sea la adecuada, de lo contrario ajustar cerrando la válvula 
+respectiva.
+3.
+Una vez corregido el defecto, informar a los involucrados, cual fue la acción 
+tomada y cualquier otra información importante para evitar que el defecto se 
+presente nuevamente. La información debe transmitirla la persona que realice la 
+corrección del defecto ocurrido en su turno correspondiente .
+
+CORREGIR EL INCLINADO
+1.
+Cuando comienza una corrida o arranque de la máquina:
+1.1.
+Temperatura óptica:
+1.1.1. Chequear la temperatura óptica y el acondicionamiento de vidrio, 
+comparar con la historia de trabajo, si el valor dado está por encima del valor 
+deseado se debe disminuir la temperatura.
+NOTA:  La tendencia siempre es de bajar temperatura debido a que el inclinado se 
+presenta por alta temperatura óptica del vidrio.
+1.1.2. Otra forma de chequear para ver si el vidrio está muy caliente es 
+tomando un envase con la pinza de agarrar los envases en el momento que la pinza 
+de la máquina la suelte sobre la plancha muerta, una vez que el operador haya 
+tomado el envase por el centro de este, colocar en forma horizontal para verificar si 
+pierde su posición, si esto ocurre nos indica que se debe bajar de dos a tres grados 
+ópticos de temperatura, esto se debe hacer aún cuando la óptica se halla 
+chequeado y comparado con la historia.
+1.2.
+Chequear aire de enfriamiento de las planchas muertas:  Para chequear 
+el aire de enfriamiento en la plancha muerta, proceder de la siguiente manera:
+1.2.1. Asegurar que las compuertas de las planchas muertas no estén 
+cerradas, si lo están, se deben abrir a una posición adecuada.
+1.2.2. Si no sale aire, asegurar que el ventilador no esté apagado, bajar 
+hacia el sótano.
+1.3.
+Chequear aire de enfriamiento del transportador frontal :  Para chequear el 
+aire en la cadena del transportador frontal, proceder de la siguiente manera: 
+ü
+Retirar el guante de una de sus manos y colocar a una altura aproximada de 15 
+centímetros sobre la malla del transportador.
+ü
+Verificar que esté saliendo suficiente aire desde la primera sección, hasta llegar 
+un poco antes del rechazador de envases si no sale revisar las compuertas y ductos .
+ü
+Chequear en los manómetros de cada área (izquierda, centro y derecha)  la 
+presión (en pulgadas de H2O).
+1.4.
+Chequear aire de enfriamiento de máquina:  Chequear de acuerdo a la 
+producción la posición del ventilador que está en el sótano, en caso de hacer algún 
+ajuste, llamar al electricista.
+1.5.
+Chequear tiempo de los empujadores:  Para realizar esta operación se 
+
+debe observar la salida del envase hacia el transportador frontal, a través de los 
+empujadores, en caso de que los envases estén saliendo muy temprano, se deben 
+retrasar a través del sistema de control digital  (Display), siempre observando el 
+empujador que tenga movimiento más crítico, es decir, el que está saliendo más 
+retrasado, así como también que la sección no se bloquee en el momento de la 
+salida del takeout (pinza) hacia la plancha muerta.
+1.6.
+Chequear presión del soplo final: Hacer una inspección visual al 
+manómetro que registra el valor de la presión, seguidamente verificar en la historia la 
+presión de trabajo de la última corrida, realizando la respectiva comparación entre 
+los valores, en caso de que esté por debajo o por encima, hacer su respectivo 
+ajuste.
+1.7.
+Chequear presión de enfriamiento de molde (Línea de 50 PSI): colocar la 
+mano en los orificios de la parte superior del molde para verificar si está saliendo o 
+no el aire de enfriamiento de lo contrario revisar las mangueras y si están obstruidas 
+retirarlas y colocar nuevas mangueras, si el problema continúa verificar 
+manualmente la presión de aire en la válvula respectiva a dicha sección y si está 
+cerrada abrirla.
+1.8.
+Chequear tiempo de molde (corto):  Verificar en la caja Com-Soc, que 
+tiempo tiene el molde en el modo OFF, si tiene menos de 155 grados dirigirse a la 
+operación grupo de tiempo de molde y llevar gradualmente hasta el valor que se 
+considere, siempre fijándose en la velocidad del invertido y el tiempo de salida de la 
+pinza hasta conseguir el máximo tiempo de molde.
+1.9.
+Tubo de la cabeza de soplo corto y angosto: Si luego de haber realizado 
+los ajustes anteriores y no se ha corregido el inclinado, verificar la longitud del tubo 
+de la cabeza de soplo, para posteriormente realizar una prueba con un tubo más 
+largo y más ancho en el diámetro interno. Si se encuentra desajustada la cabeza de 
+soplo parar la sección presionando el botón de  parada-arranque en la caja Soc, 
+aflojar el tornillo de la cabeza de soplo y alinearla manualmente con el molde 
+utilizando una llave ¾ o 7/8, para luego arrancar la máquina presionando el botón 
+parada-arranque de la caja Soc..
+2.
+Cuando el inclinado se presenta en varias secciones: Revisar el procedimiento 
+cuando comienza una corrida o arranque de máquina desde el No. 1.1 hasta el No. 
+1.9.
+3.
+Cuando salga en una sección y cavidad específica:
+3.1.
+Pinza (take out): Realizar una inspección visual a la velocidad de pinza, 
+esta debe salir suave y controlada, si sale muy rápido, ir al block de válvulas y hacer 
+el respectivo ajuste, cerrando gradualmente la aguja correspondiente, no olvidando 
+que el invertido no debe golpear al mecanismo de takeout, si con esta operación no 
+se logra controlar la velocidad proceder a realizar el ajuste de los tiempos en la caja 
+
+Soc.
+3.2.
+Agarre de la pinza:  Verificar que el agarre sea suave y preciso, además 
+se debe chequear que el agarre sea antes de la salida de la pinza hacia la plancha 
+muerta. Debemos chequear también el tiempo de entrada, salida y sacador adelante 
+de la pinza ya que si alguno de estos tiempos no se encuentra ajustado puede 
+causar el presente defecto, todos los tiempos anteriores se verifican y ajustan en los 
+controles de la caja Soc.
+3.3.
+Descentrado de la pinza:  Asegurar que la pinza esté bien centrada tanto 
+del frente hacia dentro, del lado derecho al izquierdo, como de arriba hacia abajo, en 
+algunas ocasiones se hace necesario  parar  la  sección y  probar  con  dos  envases  
+para  hacer  esta  operación  de calibración. Si la pinza presenta descentrado parar 
+la sección presionando el botón de parada-arranque en la caja Soc, aflojar el tornillo 
+de seguridad de la pinza con una llave 7/8 y golpearla suavemente para centrarla, al 
+conseguir el centrado de la misma proceder a apretar el tornillo de la pinza y  el 
+botón de parada luego arranque  la sección en los controles de la caja Soc .
+3.4.
+Altura entre el fondo del envase y la plancha muerta:  Observar que la 
+distancia entre la plancha muerta y el fondo del envase debe ser aproximadamente 
+de 1/4" para asegurar un buen enfriamiento del envase, en caso contrario parar la 
+sección presionando el botón de parada-arranque de la sección en la caja Soc, 
+aflojar el tornillo del amortiguador de altura afuera y llevar el amortiguador 
+manualmente hasta la altura deseada, al conseguir la altura especifica apretar de 
+nuevo el tornillo del amortiguador y halar el botón de parada-arranque en la caja Soc 
+para que comience a trabajar dicha sección.
+3.5.
+Alta temperatura del premolde:  Observar si el premolde presenta un 
+color rojizo cereza, esto es indicativo de que está recalentado, para mejorar esto 
+proceder a abrir un poco la compuerta de la torre de enfriamiento que suministra aire 
+al premolde, esto  permitirá endurecer un poco más el parisón.
+3.6.
+Aire de enfriamiento del molde:  Se debe verificar el enfriamiento externo 
+del molde en la torre de enfriamiento a través de la abertura en las compuertas, si 
+por cualquier razón no se puede abrir más se deben hacer cambios en las piezas de 
+las torres, para obtener más enfriamiento.
+3.7.
+Cambio de molde:  Si persiste el inclinado se debe parar la sección para 
+cambiar el molde, al mismo tiempo que se deben revisar los agujeros de entrada del 
+aire de enfriamiento del nuevo molde y las mangueras antes de montarlo .
+3.8.
+Aire guía alto:  Ir a la Caja Soc y verificar la operación de aire guía en el 
+modo ON y OFF así como también los de la operación pinza afuera en ON y OFF.  
+Calcular la diferencia en grados entre ON y OFF del aire guía, como ejemplo 
+tenemos: ON= 120    -    OFF= 250, la diferencia del soplo será de 130 grados, para 
+disminuir este aire, se debe bajar el valor de la arandela OFF de 250  a  230 grados 
+
+aproximadamente, el cual nos dará una diferencia de 110 grados, es importante 
+señalar que se debe observar el ON del aire guía y este se debe accionar luego que 
+el envase es soltado por la pinza (sacador afuera OFF), y debe cortar en el momento 
+que el empujador esté saliendo.
+3.9.
+Transferencia del parisón muy rápida ( fondo desigual): Chequear 
+visualmente el desplazamiento que tiene el invertido cuando entrega el parisón al 
+molde, si está muy rápido, hacer el ajuste en el block de válvula con la llave de 
+ajuste del Block de válvulas, aflojar la contratuerca y girar el tornillo en el sentido de 
+las agujas del reloj, para disminuir la velocidad del mecanismo, la aguja de ajuste 
+está colocada en la posición # 5, contando de derecha a izquierda en el block de 
+válvula de la sección afectada, esto con el fin de disminuir la posibilidad de producir 
+fondo desigual que a la larga se trasforma en un inclinado .
+3.10. Mecanismo del portafondo muy alto:  Verificar que la pinza no esté 
+presionando el envase contra el portafondo, esto puede ser indicativo de que el 
+mecanismo de portafondo esté muy alto o que el mecanismo de pinza esté bajo .
+3.11. Tapa frontal mal ajustada:  Constatar que la tapa frontal que está 
+colocada entre la plancha muerta y el molde, tenga una posición adecuada y 
+horizontal, la cual no impida la transferencia del envase desde el molde hasta la 
+plancha muerta, a través de la pinza.
+3.12. Tiempo de soplo final debe tener diez grados antes de la abertura del 
+molde en el modo OFF.
+3.13. Velocidad de máquina alta:  Como último recurso para mejorar el 
+inclinado, se debe bajar velocidad a la máquina en un rango entre uno y tres cortes .
+4.
+Una vez corregido el defecto, informar a los involucrados, cual fue la acción 
+tomada y cualquier otra información importante para evitar que el defecto se 
+presente nuevamente. La información debe transmitirla la persona que realice la 
+corrección del defecto ocurrido en su turno correspondiente .
+
+CORREGIR LA SOBREPRENSA
+1.
+Revisar los envases para verificar en que cavidad está saliendo el defecto, al 
+mismo tiempo debe verificar en la tabla del mapa de cavidades, la ubicación donde 
+se encuentra dicha cavidad (gota A, B, C, o D).
+2.
+Chequear si esa es realmente la cavidad que indica la tabla.
+3.
+Ir a la parte de atrás de la máquina (Zona de Premolde) y verificar si hay 
+acumulación de vidrio bajo la bisagra y sobre el candelabro o recibidor, en caso de 
+que exista vidrio acumulado eliminarlo utilizando la manguera de aire, con cuidado 
+de no salpicar vidrio a los demás o utilizar un gancho para este caso. Rechazar las 
+botellas hechas en las secciones vecinas a la que se está soplando, durante el 
+periodo en que se sople.
+4.
+Proceder a chequear en la temporización los tiempos de la subida de la guía - 
+pistón, es decir el tiempo en posición ON, si estos están muy retardados puede 
+producir sobreprensa dependiendo del tiempo que tenga el baffle 1  en posición ON,  
+en otras palabras si la carga (gota) está bajando antes que el pistón - guía suba, es 
+muy probable la aparición de la sobreprensa.  Para corregir esto adelante de 2 a 4 
+grados la subida de la guía - pistón observando primero el tiempo ON del baffle 1, y 
+ajustarlo en los controles de la caja Soc.
+5.
+Observar el equipo de acabado y verificar que no esté muy sucio así como la 
+guía - pistón, si es así desmontar y reemplazar por uno nuevo, pero antes chequear 
+el ajuste de las piezas.  Cuando vaya a colocar la guía y el pistón observar la presión 
+del o los resortes del candelabro que no esté vencida.
+6.
+Una vez montado el conjunto de guía - pistón proceder a revisar la presión de 
+subida del pistón con la sección en posición manual, accionar varias veces el switch 
+de subir y bajar el pistón y observar si la presión de subida es suave, siendo así 
+proceder  abrir más la válvula de aguja en forma moderada en el block de válvulas, 
+ahora si la presión es muy fuerte se debe cerrar la válvula de aguja gradualmente .
+7.
+En caso de haber aplicado todos los pasos anteriores y  no se ha podido 
+arreglar el defecto, llamar al mecánico de turno para  proceder a chequear la 
+calibración y ajuste del invertido.  Después de hacer esta operación verificar si 
+desapareció el defecto si no es así ir al paso siguiente.
+8.
+Revisar seguidamente las condiciones físicas en que se encuentra el 
+candelabro, en caso que esté defectuoso ya sea descentrado, doblado, con resortes 
+sin presión o golpeado se debe cambiar inmediatamente .
+9.
+Si hasta este punto no se ha podido arreglar el defecto revisar el tiempo de 
+asentamiento en ON y OFF y la bajada del pistón (OFF).  Estos tiempos deben estar 
+de tal manera que el corte (OFF) del soplo de asentamiento, no esté empujando el 
+
+vidrio después que el pistón comience su descenso debido a que puede producir 
+sobreprensa y en otro caso aguja.  En otra forma más sencilla el pistón debe bajar 
+entre 5 y 10 grados después que haya cortado (OFF) el soplo de asentamiento.
+10. Una vez corregido el defecto, informar a los involucrados, cual fue la acción 
+tomada y cualquier otra información importante para evitar que el defecto se 
+presente nuevamente. La información debe transmitirla la persona que realice la 
+corrección del defecto ocurrido en su turno correspondiente .
+
+CORREGIR MARCA DE TUBO
+1.
+Revisar que las campanas del portabombas no presenten desgaste , si este es el 
+caso remplazarlas.
+2.
+Verificar que el portabombas se encuentre centrado . 
+3.
+Verificar que el tubo de la cabeza de soplo no se encuentre doblado ni flojo . 
+4.
+Una vez corregido el defecto, informar a los involucrados, cual fue la acción 
+tomada y cualquier otra información importante para evitar que el defecto se 
+presente nuevamente. La información debe transmitirla la persona que realice la 
+corrección 
+del 
+defecto 
+ocurrido 
+en 
+su 
+turno 
+correspondiente.
+
+CORREGIR VIDRIO INTERNO PEGADO
+1.
+Verificar si el defecto está orientado por sección (es), en cuyo caso puede ser 
+causado por restos de vidrio en la sección o problemas de bloqueos de la (s) misma 
+(s). 
+2.
+Verificar que las secciones estén libres de vidrio, con el fin de evitar que el 
+mismo se adhiera al envase.
+3.
+Antes de bajar el invertido a los platos de strike, active el resoplido, para 
+asegurarse que no hay presencia de partículas sueltas, o que estás sean expulsadas 
+del área.
+4.
+Asegurar que las coronas estén en buenas condiciones, que no presenten 
+cavidades internas causadas por golpes (Knockout), o hendiduras donde pueda 
+penetrar el vidrio generando bridas y/o protuberancias en el envase que luego 
+puedan astillarse,  causando que ese vidrio penetre al interior del envase y se 
+adhiera.
+5.
+Como medida de prevención, hay que desechar la producción cada  vez que se 
+utilice aire para limpiar la máquina, o una sección de ella. Así como mantener los 
+extremos del archa limpios. 
+6.
+Verifique que el tiempo de la subida y bajada del pistón sean similares a los 
+recomendados. 
+Ejm. Pistón arriba ON ........................20 °      
+Pistón Abajo OFF
+62 °
+Baffle ON
+32 °
+Baffle OFF
+52 °
+Lo que indica que debe subir antes de que el vidrio entre y bajar 10 ° después de 
+que el baffle haya subido. 
+7.
+Igualmente como prevención, utilizar las tapas protectoras en el transportador 
+frontal, en especial en los acabados de diámetro superior a 38 mm.
+Una vez corregido el defecto, informar a los involucrados, cual fue la acción tomada 
+y cualquier otra información importante para evitar que el defecto se presente 
+nuevamente. La información debe transmitirla la persona que realice la corrección 
+del 
+defecto 
+ocurrido 
+en 
+su 
+turno 
+correspondiente
+
+CORREGIR FILAMENTO INTERNO
+1.
+Chequear visualmente la temperatura del pistón, si esta muy rojo vivo, cambiarlo 
+ya que indica que el tubo de enfriamiento del pistón esta partido u obstruido .
+2.
+Regular los tiempos de cada mecanismo de la máquina y compruebe que el 
+tiempo de pistón, bajando OFF, sea por lo menos 5 grados después de la salida de 
+baffle, o sea, que el pistón baje después de que ya ha terminado el soplo de 
+asentamiento.
+3.
+Revisar y eliminar  el vidrio suelto en la sección.
+4.
+Comprobar que la presión de contrasoplo no este muy baja, chequeando y 
+comparando con las condiciones de operación.
+5.
+Comprobar que no existe exceso de lubricación o que el lubricante este en 
+malas condiciones. 
+6.
+Chequear que el tiempo de carga sea el correcto, o sea, verifique que la entrega 
+no sea muy temprana.
+7.
+Verificar y alinear el tubo de enfriamiento con respecto al molde .
+8.
+Revisar si la punta de pistón esta golpeada, en caso afirmativo cambiar de 
+inmediato el pistón y revisar con qué se ha golpeado.
+9.
+Una vez corregido el defecto, informar a los involucrados, cual fue la acción 
+tomada y cualquier otra información importante para evitar que el defecto se 
+presente nuevamente. La información debe transmitirla la persona que realice la 
+corrección del defecto ocurrido en su turno correspondiente . 
+
+CORREGIR ACABADO ASTILLADO
+1. Centrar el portabombas con respecto al molde, el mecánico de reparación de 
+máquinas conoce el procedimiento respectivo para realizar este centrado .
+2. Verificar que las coronas no presenten cavidades internas causadas por golpes 
+(Knockout), o hendiduras donde pueda penetrar el vidrio generando bridas y/o 
+protuberancias en el envase que luego puedan astillarse.
+3. Confirmar que las cabezas de soplo tengan las medidas apropiadas . 
+4. Verificar además que el tubo de soplo tiene una longitud tal que no pueda generar 
+contacto con el acabado al bajar o  subir el portabomba para el soplo final .
+5. Verificar que los movimientos de los portabombas sean suaves .
+6. Verificar que los pistones no estén porosos, ya que esto produce acabado 
+astillado.
+7. Verificar que la velocidad del brazo de take-out sea amortiguado, tanto en la 
+entrada como en la salida para evitar el golpe sobre el acabado .
+8. Verificar que las pinzas conserven la altura correcta.
+9. Una vez corregido el defecto, informar a los involucrados cual fue la acción 
+tomada y cualquier otra información importante para evitar que el defecto se 
+presente nuevamente. La información debe transmitirla la persona que realice la 
+corrección del defecto ocurrido en su turno correspondiente .
+
+RECOMENDACIONES PARA REDUCIR INCLUSIONES METALICAS
+El siguiente listado son recomendaciones para reducir o prevenir las inclusiones de 
+hierro o de oxido de hierro en los envases de vidrio:
+1. Mantenga una alineación y tolerancias apropiadas en toda la maquina y equipo de 
+molde. Use todas las galgas disponibles durante los arranques de maquina .
+2. Inspeccione todo el equipo variable durante el proceso de alineación para el ajuste y 
+tolerancia apropiados.
+3. Inspeccione todo el equipo variable de la maquina por daño físico excesivo que 
+pudiera evitar una operación apropiada o mantener una buena alineación .
+4. Mantenga los cartuchos de los filtros dollinger de soplo final, contra soplo, o 
+enfriamiento de pistón de manera apropiada. Pudieran ser cambiados cada dos 
+meses. 
+5. Chequear las líneas que no pasen por el filtro regularmente y que estén cerradas .
+6. Limpiar todas las líneas de aire luego de los filtros Dollinger antes de cargar 
+producción en seguimiento a problemas con los filtros o bypass de línea abiertos .
+7. Chequear todas las partes de maquina y moldes antes de instalarlas en la maquina 
+para estar seguro de que están libres de oxido o corrosión.
+8. Vaciar, limpiar y recargar los envases de aceite de lubricación de maquina 
+regularmente (al menos una vez por turno) para prevenir la creación de contaminantes 
+en dichos envases.
+9. Suavizar o redondear todos aquellos filos en las partes exteriores de los anillos de 
+las coronas. Esto puede reducir los daños ocasionados y desprendimiento de material 
+tanto en los anillos como en las camisas de pistón.
+10. Inspeccionar todo equipo de Moldería o maquina removido de la maquina para 
+buscar daños excesivos. Dicho daño puede indicar que existe un problema de 
+alineación o de tolerancia (calibración).
+ 11. Inspeccionar los canales de enfriamiento de pistón para asegurar que están 
+limpios 
+antes 
+de 
+instalar 
+los 
+pistones 
+en 
+la 
+máquina.
+
+BLOQUEOS DE SECCION
+Los bloqueos de sección deben ser corregidos de inmediato para esto se debe 
+observar lo siguiente:
+1. Si se observa un bloqueo utilizar el rechazador de envases en caliente el cual 
+desechara toda la maquina para evitar riesgo de vidrio interno pegado .
+2. Revisar lo Movimientos de los mecanismos de la sección para descartar que no 
+estén chocando entre si y revisar si los tiempos entre operaciones se están 
+realizando simultáneamente ocasionando colisiones entre ellos. Si los tiempos están 
+bien revise los tornillos del bloque de válvula para disminuir o aumentar la velocidad 
+con el paso del aire del mecanismo que se observo con el problema .
+3. Revisar si el bloqueo se esta produciendo por mala entrega, de ser así verifique 
+altura de tijeras, posición de guías gotas, cucharones calientes, tubos guías 
+calientes, canales y desviadores para identificar la gota con el problema y corregirla 
+ajustando alguno de estos parámetros
+4. Verificar si el bloqueo se esta produciendo por que el envase presenta acabado 
+fallo, de ser así corregirlo de acuerdo a los pasos que indica esta guía
+5. Si tiene que limpiar la sección con aire comprimido debe desechar las secciones 
+adyacentes o utilizar el rechazador automático de secciones.
+6. Recuerde recalificar la sección según el procedimiento de trabajo F -P184018 
+7. Recuerde que la comunicación con el Inspector de Línea es muy importante por lo 
+que debe notificársele del bloqueo de la sección para lo revise en Zona Fría .
+
+RECOMENDACIONES PARA REDUCIR VETA
+La Veta es un defecto el cual tiene su origen debido a problemas de oxidación 
+del vidrio por diferentes razones, que van desde la composición del vidrio, 
+contaminantes presentes en el tanque de fundición en hornos, refinadores, 
+alimentadores y refractarios de la máquina.
+Al momento de presentarse algún evento relacionado con Vetas en alguna máquina 
+de formación de envases de vidrio, se deben tomar las siguientes recomendaciones:
+1.- Verificar que no existan batches adelantados en el tanque de fundición del horno .
+2.- Aumentar la velocidad del tubo rotor entre 4 y 5 rpm.
+3.- Disminuir temperaturas en las zonas de Acondicionamiento del Vidrio, así como 
+también mantener presiones de combustión bajas, esto con la finalidad que los 
+contaminantes se encapsulen y así evitar la inestabilidad y reacciones en el vidrio .
+4.- Verificar combustión en las diferentes zonas del Acondicionamiento .
+4.- Realizar drenaje de la máquina de formación que presente el problema para 
+descartar la presencia de algún agente extraño (contaminante) que pueda generar el 
+defecto.
+5.- Proceder a cambiar el material refractario (Tubo rotor, “ver imagen", agujas y 
+orificio, para este último caso colocar de mayor tamaño al utilizado, siempre y 
+cuando no afecte la operatividad de la máquina).
+6.- En caso de estar fabricando envases de color Ámbar y en la formulación el casco 
+utilizado sea vidrio mixto, cambiar la formulación y emplear vidrio 100% Ámbar.
+La Veta se puede presentar por muchas razones, sin embargo realizando los ajustes 
+arriba mencionados de temperaturas y velocidad del tubo rotor se puede diluir 
+cambiando la viscosidad del vidrio. 
+Imagén : tubo refractario con características especiales para erradicar la Veta .
+
+
+RECOMENDACIONES EN CASO DE APARICIÓN DE BURBUJA
+Ver "Manual y guía rápida para atender problemas de burbujas en los 
+envases"
+INFORMACIÓN ADICIONAL SOBRE EL DOCUMENTO
+Elaborado por: Julio Perez
+Cargo: Lider del Equipo de 
+Seguimiento y Mejoramiento
+No. Revisión: 10
+Razones de la Revisión:
+Recomendaciones en caso de aparición de burbuja 
+INFORMACIÓN SOBRE EL CICLO DE REVISIÓN
+ Nombre de la Persona
+Recepción
+Notificación
+Días 
+ Apr.
+Acción
+ Realizada
+Fecha 
+Tiempo
+ Resp.
+Nestor Valero
+Gabriel Vasquez
+23/12/2016
+09/01/2017
+5
+5
+Aprobado
+Aprobado
+09/01/2017
+09/01/2017
+17
+0
+Tiempo de respuesta: 17 día(s)
+ Información Adicional - Nivel Autorizado
